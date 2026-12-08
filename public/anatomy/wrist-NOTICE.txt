@@ -1,0 +1,34 @@
+Clinical Twin wrist and forearm reference
+
+Source
+Noura Hamze, Matthias Harders, Markus Walzthöni, Fabio Carrillo and
+Philipp Fürnstahl (2020). A 3D geometric model for the human forearm, v1.
+https://doi.org/10.5281/zenodo.3728255
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Research method
+Hamze et al. Automatic modelling of human musculoskeletal ligaments.
+Technology and Health Care. https://doi.org/10.3233/THC-202550
+
+Clinical Twin imports published bone surfaces, author-modeled ligament meshes,
+and the articular meshes distributed in the research archive. The ligament
+geometry follows modeled attachment sites. The study shows one regional
+reference, with its bone, ligament and cartilage meshes in the original
+relative pose. Its geometry is independent of the app's whole-body references.
+The metacarpals are a single grouped source object. The model omits finger
+phalanges and covers selected tissue bundles only.
+
+Adaptations
+Clinical Twin rotates the common coordinate basis to Y-up, translates the
+coordinate origin, converts millimeters to meters, welds coincident vertices,
+recalculates normals, assigns display colors, and groups several anatomical
+subdivisions for interactive use. The conversions and groupings are recorded
+in the manifest alongside source checksums.
+
+Rebuild
+Download forearm_model.zip from version 1 of the Zenodo record. Run
+node scripts/wrist-pipeline.mjs /path/to/forearm_model.zip
+and check the outputs with node scripts/wrist-check.mjs.

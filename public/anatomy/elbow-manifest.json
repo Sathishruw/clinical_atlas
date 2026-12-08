@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "BodyParts3D, Database Center for Life Science",
+    "release": "4.0",
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "noticeUrl": "/anatomy/elbow-NOTICE.txt",
+    "note": "Cropped BodyParts3D adult male elbow reference in source pose. The left forearm membrane uses the source’s mirrored mesh.",
+    "crop": {
+      "minY": 0.89,
+      "maxY": 1.16
+    },
+    "inputAssets": {
+      "upper-limb-bones.glb": "3c13f22dc4b225995d0f5ef3ca415985d5383b4fb77eadf10364dd5c7411c196",
+      "upper-limb-connective.glb": "ccd099a4210e5db97dca7378d37f35f766e8a7e02112eb713b12675f795dfecd"
+    }
+  },
+  "models": {
+    "male": {
+      "label": "BodyParts3D adult male elbow reference",
+      "layers": {
+        "elbow-bones": {
+          "url": "/anatomy/elbow-bones.glb",
+          "bytes": 53732,
+          "sha256": "a25aa50af0428239601365b76e3dfafec7eea3898efaf98162285e7284a036ee"
+        },
+        "elbow-connective": {
+          "url": "/anatomy/elbow-connective.glb",
+          "bytes": 21256,
+          "sha256": "7f0cd178fd7c892e32b66fbc60c92008e6f7e3f6a6186f0116c07e720fd69c4d"
+        }
+      },
+      "structures": [
+        {
+          "id": "elbow-humerus-left",
+          "label": "Left humerus",
+          "layer": "elbow-bones",
+          "nodeName": "elbow-humerus-left",
+          "laterality": "left",
+          "tissue": "bone",
+          "concept": "FMA:23131",
+          "sourceNodes": [
+            "FJ3262"
+          ],
+          "aliases": [
+            "upper arm bone",
+            "left upper arm bone",
+            "left elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              0.17771899700164795,
+              1.0292099714279175,
+              0.0510559007525444
+            ],
+            "max": [
+              0.24075999855995178,
+              1.159999966621399,
+              0.08355169743299484
+            ]
+          }
+        },
+        {
+          "id": "elbow-radius-left",
+          "label": "Left radius",
+          "layer": "elbow-bones",
+          "nodeName": "elbow-radius-left",
+          "laterality": "left",
+          "tissue": "bone",
+          "concept": "FMA:23465",
+          "sourceNodes": [
+            "FJ3277"
+          ],
+          "aliases": [
+            "left elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              0.21983599662780762,
+              0.8899999856948853,
+              0.06146929785609245
+            ],
+            "max": [
+              0.26101136207580566,
+              1.0350099802017212,
+              0.0991043895483017
+            ]
+          }
+        },
+        {
+          "id": "elbow-ulna-left",
+          "label": "Left ulna",
+          "layer": "elbow-bones",
+          "nodeName": "elbow-ulna-left",
+          "laterality": "left",
+          "tissue": "bone",
+          "concept": "FMA:23468",
+          "sourceNodes": [
+            "FJ3286"
+          ],
+          "aliases": [
+            "left elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              0.19689199328422546,
+              0.8899999856948853,
+              0.04455230012536049
+            ],
+            "max": [
+              0.23252461850643158,
+              1.0524699687957764,
+              0.09879527240991592
+            ]
+          }
+        },
+        {
+          "id": "elbow-humerus-right",
+          "label": "Right humerus",
+          "layer": "elbow-bones",
+          "nodeName": "elbow-humerus-right",
+          "laterality": "right",
+          "tissue": "bone",
+          "concept": "FMA:23130",
+          "sourceNodes": [
+            "FJ3368"
+          ],
+          "aliases": [
+            "upper arm bone",
+            "right upper arm bone",
+            "right elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              -0.24084100127220154,
+              1.0291999578475952,
+              0.05103909969329834
+            ],
+            "max": [
+              -0.1777220070362091,
+              1.159999966621399,
+              0.08358869701623917
+            ]
+          }
+        },
+        {
+          "id": "elbow-radius-right",
+          "label": "Right radius",
+          "layer": "elbow-bones",
+          "nodeName": "elbow-radius-right",
+          "laterality": "right",
+          "tissue": "bone",
+          "concept": "FMA:23464",
+          "sourceNodes": [
+            "FJ3349"
+          ],
+          "aliases": [
+            "right elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              -0.2608862519264221,
+              0.8899999856948853,
+              0.061102598905563354
+            ],
+            "max": [
+              -0.21983298659324646,
+              1.0350500345230103,
+              0.09868304431438446
+            ]
+          }
+        },
+        {
+          "id": "elbow-ulna-right",
+          "label": "Right ulna",
+          "layer": "elbow-bones",
+          "nodeName": "elbow-ulna-right",
+          "laterality": "right",
+          "tissue": "bone",
+          "concept": "FMA:23467",
+          "sourceNodes": [
+            "FJ3391"
+          ],
+          "aliases": [
+            "right elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              -0.23257692158222198,
+              0.8899999856948853,
+              0.04479919746518135
+            ],
+            "max": [
+              -0.1968809962272644,
+              1.0524499416351318,
+              0.09914076328277588
+            ]
+          }
+        },
+        {
+          "id": "elbow-forearm-interosseous-membrane-left",
+          "label": "Left interosseous membrane of the forearm",
+          "layer": "elbow-connective",
+          "nodeName": "elbow-forearm-interosseous-membrane-left",
+          "laterality": "left",
+          "tissue": "ligament",
+          "concept": "FMA:23708",
+          "sourceNodes": [
+            "FJ1476M"
+          ],
+          "aliases": [
+            "forearm syndesmosis",
+            "left forearm syndesmosis",
+            "left elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              0.22894500195980072,
+              0.8899999856948853,
+              0.07011710107326508
+            ],
+            "max": [
+              0.24615171551704407,
+              0.9777899980545044,
+              0.0986415222287178
+            ]
+          }
+        },
+        {
+          "id": "elbow-forearm-interosseous-membrane-right",
+          "label": "Right interosseous membrane of the forearm",
+          "layer": "elbow-connective",
+          "nodeName": "elbow-forearm-interosseous-membrane-right",
+          "laterality": "right",
+          "tissue": "ligament",
+          "concept": "FMA:23707",
+          "sourceNodes": [
+            "FJ1476"
+          ],
+          "aliases": [
+            "forearm syndesmosis",
+            "right forearm syndesmosis",
+            "right elbow",
+            "elbow"
+          ],
+          "bounds": {
+            "min": [
+              -0.24615171551704407,
+              0.8899999856948853,
+              0.07011710107326508
+            ],
+            "max": [
+              -0.22894500195980072,
+              0.9777899980545044,
+              0.0986415222287178
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

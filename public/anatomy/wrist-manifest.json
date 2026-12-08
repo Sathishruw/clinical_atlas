@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "Hamze et al. – A 3D geometric model for the human forearm",
+    "release": "2020 · v1",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://zenodo.org/records/3728255",
+    "note": "A single forearm research model. The ligament surfaces were modeled by the authors around anatomical attachment sites. Structures retain their relative pose in the source model.",
+    "archiveSha256": "9e88aaf7a87722019f8f947ccfc3fdf84d259715936d00ddd2ba2f713c436ee3",
+    "sourceFiles": {
+      "forearm_model/bones/Radius.obj": "0588e6e57056109dd40525ff02e37025fed7583364c6fa44d1e5a9cce7545f14",
+      "forearm_model/bones/Ulna.obj": "c523e90059f5c632b224429072c0fb8e2758ba27bc5e6b7f77fc283ba9f09395",
+      "forearm_model/bones/Scaphoid.obj": "0c9455c717b14e25d4dafbc382918889f033d92a4f2434878616ec67718f44e0",
+      "forearm_model/bones/Lunate.obj": "c90151722c10f0082c291671ba72344d2ba39c2a96895926a0c62c674f5e7d72",
+      "forearm_model/bones/Triquetrum.obj": "557d8bee18994b6fef7871ed1fc3c4cc7d5a89521a9b8ff8ef1aa81d656f8036",
+      "forearm_model/bones/Pisiform.obj": "b0137841516c1ce64fce058855ecdd8a4e968f4bf3d580777731044b8270c0f8",
+      "forearm_model/bones/Trapezium.obj": "ba0d47aa9155a9c7b36aa89943d5bd18198082fd9fba767732d98fae56d10a08",
+      "forearm_model/bones/Trapezoid.obj": "a991e2719579e450096c4c525d11cfe0707ac078565fca1d2402df0784ceede7",
+      "forearm_model/bones/Capitate.obj": "f4d964d3ec752e8504eba004e7e17550bf09e37b8d810a03d77dcba6581d72ee",
+      "forearm_model/bones/Hamate.obj": "ebcd784192bfaa1caeed13ef505cf878ec4636f41efc5024029aba0f5f7c6059",
+      "forearm_model/bones/MetaCarpal.obj": "caa2e458b1fc3e763e089dc81f40179eb13fc8610aa02b68fce7ce241d88d302",
+      "forearm_model/ligaments/DRCL1.obj": "7bc6549dde0ba998391e1adcbcd0767c21140554e0583cedeeb8e576c259a526",
+      "forearm_model/ligaments/DRCL2.obj": "5ba6e6d684741f2544e2cb63a8cf2427ab880c6a352bd8bafd6c8025f7d48c1a",
+      "forearm_model/ligaments/DRUL1.obj": "a797f9d0cc5d99256a07b9ec0163479309e878031c1a461982376af9cf2469eb",
+      "forearm_model/ligaments/DRUL2.obj": "a19d3d3bae427a6c38e95c311d7748e23e4e9701e7eb38c829e8e57ecc560194",
+      "forearm_model/ligaments/PRUL1.obj": "e51adcd075b296b5cca41ada5d78f779f341b6b0e795a394682ed18cbe7fc765",
+      "forearm_model/ligaments/PRUL2.obj": "a1b336acde3372774be53ab8924d6b3fdf4227c5a692130d64347da701106853",
+      "forearm_model/ligaments/PUCL1.obj": "a358cd54c9abb7bc603b14d9a24c4b78f3ca856140438460a6c17dbeaa18276e",
+      "forearm_model/ligaments/PUCL2.obj": "1319e3a9ce9aa801d33f65337bb200d67972f0d5cd068a50fbfb6b6807312df8",
+      "forearm_model/ligaments/PUCL3.obj": "cf645cd9a0b3a176aeb8a57e88ccb5202f104c7f1f8a23bdf5985c8a21d9d6e7",
+      "forearm_model/ligaments/LRLL.obj": "28b7a0faf8db95d9f427832f49b9c7f9453460cedf80311cb809199eda01bdd1",
+      "forearm_model/ligaments/SRLL.obj": "019a7a93617b6d4d6ed8b54c0af3c0b4b9e95aa0f6fceeb24f4277f4b36273b4",
+      "forearm_model/ligaments/RCOL.obj": "c1c2490c9813f2150f0a8e8a38205857d86b01cb9f4b18ec7058da5b74694f66",
+      "forearm_model/ligaments/RCAL.obj": "234d8ceb67e2c1684de3506ce813811c89fff9ec5e3ef3871189bc2f427d5b1e",
+      "forearm_model/ligaments/UCL.obj": "223042302102985e10b8d5491131594e8b483899239f2152cc86860bfdb0e7ae",
+      "forearm_model/ligaments/ULL.obj": "ba3f06e2b03607f17ee58200c5bfdb2fc276b4f3ff846409c6856dd4a3762e74",
+      "forearm_model/ligaments/POC.obj": "45f799c2f2f7636f99b4d6d47d92b1c30bb64940fa3c79684239a14e91a7ab3c",
+      "forearm_model/ligaments/DOAC.obj": "86a9a42fcc180587b2f52725a35b230b5351168ad32d489df234eb6cecbd93ba",
+      "forearm_model/ligaments/CBP.obj": "e59e1cbded74b13ae8e8acf9cbdbd1821c38354afaaddc05e7ed058c0f7bfd82",
+      "forearm_model/ligaments/CBD.obj": "a48265d7ef7bc77e86ad1ceec38603ff70d1b3f38098445971445a2cd82608eb",
+      "forearm_model/ligaments/AB.obj": "2227697427c97f79cf7a26758ffe7e26219883d10ef715e33558a001bc82261d",
+      "forearm_model/ligaments/DOB.obj": "885aec3e5dad7b9d73a221b2de33c9f2d32f333d28598cda3949e0ca8911a103",
+      "forearm_model/discs/disc_pt609.ply": "9e4ae74cf522071dfcb8e63902c4fdddb661497a7fa157bfbd4161d0d946d201",
+      "forearm_model/discs/radius_cartilage_pt609.ply": "c8c80682526a9c36b238206d0359a93dd040040d243312a02c5794bd6b81ea7f",
+      "forearm_model/discs/ulna_cartilage_pt609.ply": "5e833a6dd2b7c8fe3e1051ff2cce4b7b68d27ce835893f3b9e3be4778318dc07"
+    }
+  },
+  "models": {
+    "male": {
+      "label": "Wrist and forearm research model",
+      "layers": {
+        "wrist-bones": {
+          "url": "/anatomy/wrist-bones.glb",
+          "bytes": 1849696,
+          "sha256": "3da77d6b54b6adbc60aee14c5f4dbd742355c4be1b5531441e5744fdcf529c0a"
+        },
+        "wrist-ligaments": {
+          "url": "/anatomy/wrist-ligaments.glb",
+          "bytes": 415300,
+          "sha256": "26f8bb9943bd935c99113588760536862c7efc87599f50680c2a9cd655f69565"
+        },
+        "wrist-cartilage": {
+          "url": "/anatomy/wrist-cartilage.glb",
+          "bytes": 95012,
+          "sha256": "dd43841052db3815635c8acd8ce5eb357f7b0acafb5db883c33c17a0518319d4"
+        }
+      },
+      "structures": [
+        {
+          "id": "wrist-bone-radius",
+          "label": "Radius",
+          "nodeName": "wrist-bone-radius",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [
+            "forearm bone"
+          ],
+          "sourceNodes": [
+            "forearm_model/bones/Radius.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.012585006654262543,
+              0.045765504240989685,
+              -0.02815280109643936
+            ],
+            "max": [
+              0.02240540273487568,
+              0.2575205862522125,
+              0.01781179942190647
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-ulna",
+          "label": "Ulna",
+          "nodeName": "wrist-bone-ulna",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [
+            "forearm bone"
+          ],
+          "sourceNodes": [
+            "forearm_model/bones/Ulna.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.030244506895542145,
+              0.05487610027194023,
+              -0.013767799362540245
+            ],
+            "max": [
+              0.020796095952391624,
+              0.28521138429641724,
+              0.01719360053539276
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-scaphoid",
+          "label": "Scaphoid",
+          "nodeName": "wrist-bone-scaphoid",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Scaphoid.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.0007805023342370987,
+              0.03520399332046509,
+              -0.0018041000002995133
+            ],
+            "max": [
+              0.01585119590163231,
+              0.05288819968700409,
+              0.0243087001144886
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-lunate",
+          "label": "Lunate",
+          "nodeName": "wrist-bone-lunate",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Lunate.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.01615089364349842,
+              0.043783798813819885,
+              -0.0022041997872292995
+            ],
+            "max": [
+              0.0013502959627658129,
+              0.05695260688662529,
+              0.01582759991288185
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-triquetrum",
+          "label": "Triquetrum",
+          "nodeName": "wrist-bone-triquetrum",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Triquetrum.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.024633407592773438,
+              0.03289920091629028,
+              -0.00014019965601619333
+            ],
+            "max": [
+              -0.009275207296013832,
+              0.049661193042993546,
+              0.01610260084271431
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-pisiform",
+          "label": "Pisiform",
+          "nodeName": "wrist-bone-pisiform",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Pisiform.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.025137297809123993,
+              0.02886740118265152,
+              0.013641900382936
+            ],
+            "max": [
+              -0.012453705072402954,
+              0.04181210324168205,
+              0.02531770057976246
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-trapezium",
+          "label": "Trapezium",
+          "nodeName": "wrist-bone-trapezium",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Trapezium.obj"
+          ],
+          "bounds": {
+            "min": [
+              0.007532600313425064,
+              0.02574809268116951,
+              0.0044594998471438885
+            ],
+            "max": [
+              0.02533930167555809,
+              0.0417993925511837,
+              0.026301398873329163
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-trapezoid",
+          "label": "Trapezoid",
+          "nodeName": "wrist-bone-trapezoid",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Trapezoid.obj"
+          ],
+          "bounds": {
+            "min": [
+              0.00524189742282033,
+              0.026681305840611458,
+              -0.0035466994158923626
+            ],
+            "max": [
+              0.01769319921731949,
+              0.0384770967066288,
+              0.014681199565529823
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-capitate",
+          "label": "Capitate",
+          "nodeName": "wrist-bone-capitate",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Capitate.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.01007009856402874,
+              0.02170579507946968,
+              -0.004246100317686796
+            ],
+            "max": [
+              0.0074263992719352245,
+              0.04702049121260643,
+              0.014321699738502502
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-hamate",
+          "label": "Hamate",
+          "nodeName": "wrist-bone-hamate",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/bones/Hamate.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.020778000354766846,
+              0.017389297485351562,
+              -0.0014997997786849737
+            ],
+            "max": [
+              -0.0033190003596246243,
+              0.03916909918189049,
+              0.02228190004825592
+            ]
+          }
+        },
+        {
+          "id": "wrist-bone-metacarpal",
+          "label": "Metacarpals (grouped)",
+          "nodeName": "wrist-bone-metacarpal",
+          "layer": "wrist-bones",
+          "tissue": "bone",
+          "aliases": [
+            "hand bones"
+          ],
+          "sourceNodes": [
+            "forearm_model/bones/MetaCarpal.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.025343596935272217,
+              -0.0001070022553903982,
+              -0.00610499968752265
+            ],
+            "max": [
+              0.04901200160384178,
+              0.036182694137096405,
+              0.02673020027577877
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-drcl1",
+          "label": "Dorsal radiocarpal ligament (bundle 1)",
+          "nodeName": "wrist-ligament-drcl1",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "DRCL1",
+            "DRC"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/DRCL1.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.017746001482009888,
+              0.04108680784702301,
+              0.01447529997676611
+            ],
+            "max": [
+              0.004965499974787235,
+              0.05879330262541771,
+              0.017077399417757988
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-drcl2",
+          "label": "Dorsal radiocarpal ligament (bundle 2)",
+          "nodeName": "wrist-ligament-drcl2",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "DRCL2",
+            "DRC"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/DRCL2.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.009631606750190258,
+              0.049434907734394073,
+              0.014552700333297253
+            ],
+            "max": [
+              0.006092903204262257,
+              0.057085905224084854,
+              0.01676682010293007
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-drul1",
+          "label": "Dorsal radioulnar ligament (bundle 1)",
+          "nodeName": "wrist-ligament-drul1",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "DRUL1",
+            "TFCC"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/DRUL1.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.028283005580306053,
+              0.05487610027194023,
+              -0.0006556997541338205
+            ],
+            "max": [
+              -0.011686401441693306,
+              0.060564301908016205,
+              0.009306199848651886
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-drul2",
+          "label": "Dorsal radioulnar ligament (bundle 2)",
+          "nodeName": "wrist-ligament-drul2",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "DRUL2",
+            "TFCC"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/DRUL2.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.026776092126965523,
+              0.05525000020861626,
+              -0.0006556997541338205
+            ],
+            "max": [
+              -0.011686401441693306,
+              0.06322509795427322,
+              0.008319499902427197
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-prul1",
+          "label": "Palmar radioulnar ligament (bundle 1)",
+          "nodeName": "wrist-ligament-prul1",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "PRUL1",
+            "volar radioulnar ligament",
+            "TFCC"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/PRUL1.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.027655594050884247,
+              0.05487610027194023,
+              0.008307299576699734
+            ],
+            "max": [
+              -0.006866592448204756,
+              0.06005880609154701,
+              0.017402200028300285
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-prul2",
+          "label": "Palmar radioulnar ligament (bundle 2)",
+          "nodeName": "wrist-ligament-prul2",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "PRUL2",
+            "volar radioulnar ligament",
+            "TFCC"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/PRUL2.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.02665969915688038,
+              0.05516805872321129,
+              0.007325199898332357
+            ],
+            "max": [
+              -0.006866592448204756,
+              0.0628126859664917,
+              0.017402200028300285
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-pucl1",
+          "label": "Palmar ulnocarpal ligament (bundle 1)",
+          "nodeName": "wrist-ligament-pucl1",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "PUCL1",
+            "volar ulnocarpal ligament"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/PUCL1.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.018743805587291718,
+              0.045611098408699036,
+              0.0006280841771513224
+            ],
+            "max": [
+              -0.013469497673213482,
+              0.05925000086426735,
+              0.003942500334233046
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-pucl2",
+          "label": "Palmar ulnocarpal ligament (bundle 2)",
+          "nodeName": "wrist-ligament-pucl2",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "PUCL2",
+            "volar ulnocarpal ligament"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/PUCL2.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.027653107419610023,
+              0.03950309753417969,
+              -0.0013652696507051587
+            ],
+            "max": [
+              -0.0015769043238833547,
+              0.05922349542379379,
+              0.005929999984800816
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-pucl3",
+          "label": "Palmar ulnocarpal ligament (bundle 3)",
+          "nodeName": "wrist-ligament-pucl3",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "PUCL3",
+            "volar ulnocarpal ligament"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/PUCL3.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.01668960601091385,
+              0.0534512922167778,
+              0.0020783001091331244
+            ],
+            "max": [
+              -0.010256103239953518,
+              0.060188401490449905,
+              0.004615699872374535
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-lrll",
+          "label": "Long radiolunate ligament",
+          "nodeName": "wrist-ligament-lrll",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "LRLL"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/LRLL.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.0036181029863655567,
+              0.04442649707198143,
+              -0.0017909430898725986
+            ],
+            "max": [
+              0.008444396778941154,
+              0.0520767979323864,
+              0.0020634999964386225
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-srll",
+          "label": "Short radiolunate ligament",
+          "nodeName": "wrist-ligament-srll",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "SRLL"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/SRLL.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.00764379883185029,
+              0.04742540046572685,
+              -0.0022153996396809816
+            ],
+            "max": [
+              -0.0005518951220437884,
+              0.057182494550943375,
+              0.002010500058531761
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-rcol",
+          "label": "Radial collateral ligament of the wrist",
+          "nodeName": "wrist-ligament-rcol",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "RCOL"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/RCOL.obj"
+          ],
+          "bounds": {
+            "min": [
+              0.01780090294778347,
+              0.03245779499411583,
+              0.006911700125783682
+            ],
+            "max": [
+              0.022751297801733017,
+              0.055168699473142624,
+              0.015279700048267841
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-rcal",
+          "label": "Radiocapitate ligament",
+          "nodeName": "wrist-ligament-rcal",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "RCAL",
+            "radioscaphocapitate ligament"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/RCAL.obj"
+          ],
+          "bounds": {
+            "min": [
+              0.0029371031560003757,
+              0.034480299800634384,
+              -0.0031425999477505684
+            ],
+            "max": [
+              0.00857230369001627,
+              0.05406109616160393,
+              0.0022650999017059803
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-ucl",
+          "label": "Ulnar collateral ligament of the wrist",
+          "nodeName": "wrist-ligament-ucl",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "UCL"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/UCL.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.024653397500514984,
+              0.04557980224490166,
+              0.0018962002359330654
+            ],
+            "max": [
+              -0.017122406512498856,
+              0.05922349542379379,
+              0.007307299878448248
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-ull",
+          "label": "Ulnolunate ligament",
+          "nodeName": "wrist-ligament-ull",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "ULL"
+          ],
+          "parentId": "wrist-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/ULL.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.018653105944395065,
+              0.052426498383283615,
+              0.01279819943010807
+            ],
+            "max": [
+              -0.012631896883249283,
+              0.0622171014547348,
+              0.015768500044941902
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligaments",
+          "label": "Wrist ligaments",
+          "nodeName": "wrist-ligaments",
+          "layer": "wrist-ligaments",
+          "tissue": "region",
+          "aliases": [
+            "carpal ligaments",
+            "wrist joint"
+          ],
+          "bounds": {
+            "min": [
+              -0.028283005580306053,
+              0.03245779499411583,
+              -0.0031425999477505684
+            ],
+            "max": [
+              0.022751297801733017,
+              0.06322509795427322,
+              0.017402200028300285
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-poc",
+          "label": "Proximal oblique cord",
+          "nodeName": "wrist-ligament-poc",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "POC",
+            "oblique ligament",
+            "ligament of Weitbrecht"
+          ],
+          "parentId": "forearm-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/POC.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.005657699424773455,
+              0.20148208737373352,
+              -0.011803199537098408
+            ],
+            "max": [
+              0.006319000385701656,
+              0.2512070834636688,
+              -0.004427000880241394
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-doac",
+          "label": "Dorsal oblique accessory cord",
+          "nodeName": "wrist-ligament-doac",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "DOAC"
+          ],
+          "parentId": "forearm-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/DOAC.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.005692092701792717,
+              0.16756337881088257,
+              -0.009707700461149216
+            ],
+            "max": [
+              0.003738204948604107,
+              0.20464828610420227,
+              -0.006587499752640724
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-cbp",
+          "label": "Central band (proximal part)",
+          "nodeName": "wrist-ligament-cbp",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "CBP"
+          ],
+          "parentId": "forearm-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/CBP.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.008220397867262363,
+              0.14551159739494324,
+              -0.009176299907267094
+            ],
+            "max": [
+              0.004609100520610809,
+              0.19359879195690155,
+              -0.003692700294777751
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-cbd",
+          "label": "Central band (distal part)",
+          "nodeName": "wrist-ligament-cbd",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "CBD"
+          ],
+          "parentId": "forearm-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/CBD.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.013356704264879227,
+              0.11002250760793686,
+              -0.006078599952161312
+            ],
+            "max": [
+              0.005156402476131916,
+              0.1703626960515976,
+              0.002329499227926135
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-ab",
+          "label": "Accessory band",
+          "nodeName": "wrist-ligament-ab",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "AB"
+          ],
+          "parentId": "forearm-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/AB.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.014443100430071354,
+              0.09625740349292755,
+              -0.004101799800992012
+            ],
+            "max": [
+              0.004584197886288166,
+              0.13651739060878754,
+              0.005321499891579151
+            ]
+          }
+        },
+        {
+          "id": "wrist-ligament-dob",
+          "label": "Distal oblique bundle",
+          "nodeName": "wrist-ligament-dob",
+          "layer": "wrist-ligaments",
+          "tissue": "ligament",
+          "aliases": [
+            "DOB",
+            "distal oblique band"
+          ],
+          "parentId": "forearm-ligaments",
+          "sourceNodes": [
+            "forearm_model/ligaments/DOB.obj"
+          ],
+          "bounds": {
+            "min": [
+              -0.016249602660536766,
+              0.0613522045314312,
+              0.004290900193154812
+            ],
+            "max": [
+              -0.0075532072223722935,
+              0.10102499276399612,
+              0.011174499988555908
+            ]
+          }
+        },
+        {
+          "id": "forearm-ligaments",
+          "label": "Forearm interosseous membrane",
+          "nodeName": "forearm-ligaments",
+          "layer": "wrist-ligaments",
+          "tissue": "region",
+          "aliases": [
+            "forearm ligaments",
+            "radioulnar syndesmosis"
+          ],
+          "bounds": {
+            "min": [
+              -0.016249602660536766,
+              0.0613522045314312,
+              -0.011803199537098408
+            ],
+            "max": [
+              0.006319000385701656,
+              0.2512070834636688,
+              0.011174499988555908
+            ]
+          }
+        },
+        {
+          "id": "wrist-disc",
+          "label": "Triangular fibrocartilage disc",
+          "nodeName": "wrist-disc",
+          "layer": "wrist-cartilage",
+          "tissue": "cartilage",
+          "aliases": [
+            "TFCC",
+            "articular disc"
+          ],
+          "sourceNodes": [
+            "forearm_model/discs/disc_pt609.ply"
+          ],
+          "bounds": {
+            "min": [
+              -0.022342314943671227,
+              0.05375918745994568,
+              0.0036757129710167646
+            ],
+            "max": [
+              -0.0008182525634765625,
+              0.05931024253368378,
+              0.013958948664367199
+            ]
+          }
+        },
+        {
+          "id": "wrist-radius-cartilage",
+          "label": "Distal radius articular cartilage",
+          "nodeName": "wrist-radius-cartilage",
+          "layer": "wrist-cartilage",
+          "tissue": "cartilage",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/discs/radius_cartilage_pt609.ply"
+          ],
+          "bounds": {
+            "min": [
+              -0.012095092795789242,
+              0.045265503227710724,
+              -0.0025361995212733746
+            ],
+            "max": [
+              0.01540879812091589,
+              0.05875680595636368,
+              0.01677040010690689
+            ]
+          }
+        },
+        {
+          "id": "wrist-ulna-cartilage",
+          "label": "Distal ulna articular cartilage",
+          "nodeName": "wrist-ulna-cartilage",
+          "layer": "wrist-cartilage",
+          "tissue": "cartilage",
+          "aliases": [],
+          "sourceNodes": [
+            "forearm_model/discs/ulna_cartilage_pt609.ply"
+          ],
+          "bounds": {
+            "min": [
+              -0.030244506895542145,
+              0.05437609925866127,
+              0.0007583999540656805
+            ],
+            "max": [
+              -0.010776306502521038,
+              0.06222419813275337,
+              0.015965700149536133
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

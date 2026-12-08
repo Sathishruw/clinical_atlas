@@ -1,0 +1,35 @@
+Clinical Twin arm bones in the Clinical atlas
+
+Bone geometry
+Z-Anatomy, the libre 3D atlas of anatomy, by Gauthier Kervyn and
+contributors, CC BY-SA 4.0, based on BodyParts3D, © The Database
+Center for Life Science. Ana3D (3D Anatomy project) converted the
+source data to compressed glTF. The packaged joint-atlas geometry and
+its source credits are documented in joint-reference-NOTICE.txt.
+https://ana3d.app/en/atlas/z-anatomy/
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Target reference
+Clinical Twin placed the humerus, radius, and ulna into the separate
+male and female HuBMAP Human Reference Atlas body poses. The original
+body surfaces and their source attribution are documented in NOTICE.txt.
+https://humanatlas.io/3d-reference-library
+
+Changes and coverage
+The arm meshes preserve the source bone shape. Clinical Twin aligned
+them to estimated shoulder, elbow, and wrist landmarks from the
+reference skin and applied uniform scaling to each arm segment.
+The radius and ulna share the same forearm placement. The placements
+are educational estimates. Both bodies use bone surfaces from a
+separate adult male atlas. The precise native internal anatomy of the
+individual reference bodies cannot be inferred from these placements.
+
+License for the adapted bone geometry and mesh catalogue
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Rebuild and verification
+From the Clinical Twin checkout, with the packaged source assets:
+  node scripts/clinical-arm-bones-pipeline.mjs
+  node scripts/clinical-arm-bones-check.mjs

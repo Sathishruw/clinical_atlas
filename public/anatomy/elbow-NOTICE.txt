@@ -1,0 +1,25 @@
+Clinical Twin elbow reference
+
+BodyParts3D, © The Database Center for Life Science, licensed under Creative
+Commons Attribution 4.0 International (CC BY 4.0).
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+https://creativecommons.org/licenses/by/4.0/
+
+Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K.
+BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids
+Research. 2009;37(Database issue):D782–D785. PMID 18835852.
+https://pubmed.ncbi.nlm.nih.gov/18835852/
+
+This is a separate adult male reference derived from the BodyParts3D 4.0 is-a
+release. It contains the distal humerus, proximal radius and ulna, and a
+portion of the interosseous membrane of the forearm. The source supplies the
+left forearm membrane as a mirrored mesh. The study does not include the
+elbow collateral or annular ligaments.
+
+The conversion preserves source alignment and relative positions, sections
+the meshes between horizontal display planes, recolors the surfaces, and
+compresses them as GLB. The planes use open cut edges. These structures have
+not been registered to either whole-body CT skeleton.
+
+Rebuild from this project's packaged BodyParts3D assets by running
+node scripts/elbow-pipeline.mjs

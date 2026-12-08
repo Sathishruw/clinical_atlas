@@ -1,0 +1,45 @@
+Clinical Twin skeletal reference models
+
+Source
+Seyed Hamidreza Alavi and Malte Asseln (2026). Visible-Human-3d-Models.
+BoneHub, Hugging Face. DOI 10.57967/hf/10464.
+https://huggingface.co/datasets/BoneHub/visible-human-3d-models
+https://doi.org/10.57967/hf/10464
+Pinned revision 9cdfccfc74a42ea657c2adf055513e6371239f49
+
+Underlying CT
+Andreassen, T.E., Hume, D.R., Hamilton, L.D., Walker, K.E.,
+Higinbotham, S.E., and Shelburne, K.B. (2023). Three Dimensional Lower
+Extremity Musculoskeletal Geometry of the Visible Human Female and Male.
+Scientific Data 10, 34. https://doi.org/10.1038/s41597-022-01905-2
+Images originate from the U.S. National Library of Medicine Visible Human
+Project and were aligned and redistributed by the University of Denver
+Center for Orthopaedic Biomechanics.
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Changes
+Clinical Twin converted the CT-segmented bone surfaces from STL to glTF,
+rotated them into a Y-up coordinate system, converted millimeters to
+meters, set a foot-based ground origin, and simplified and compressed the
+triangles for interactive display. All surfaces retain their relative
+positions in each donor's CT. This study uses the source scan pose.
+Registration against the app's organ or muscle references is unverified.
+
+Coverage
+The male and female models contain 142 and 143 labeled source surfaces,
+respectively. The female donor has a sixth lumbar vertebra. Individual
+phalanges are grouped by digit. The cranium and maxilla share a label,
+the mandible has its own label, and the sacrum label includes the coccyx.
+The sternum is a single surface. Parts of the source elbow scans are
+missing. This segmentation excludes the hyoid, costal cartilage, and
+sesamoid bones apart from the patellae.
+https://huggingface.co/datasets/BoneHub/visible-human-3d-models#known-issues--limitations
+
+Rebuild
+Retrieve the CT/Mesh STL files from the pinned revision above. Keep the
+repository-relative paths listed in scripts/skeleton-sources.json, which
+also records their source checksums. From the Clinical Twin checkout run
+node scripts/skeleton-pipeline.mjs --source-dir <download-root>

@@ -1,0 +1,34 @@
+{
+  "name": "clinical-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --host localhost --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host localhost --strictPort",
+    "test": "vitest run && npm run anatomy:check",
+    "anatomy:check": "node scripts/anatomy-check.mjs && node scripts/clinical-limbs-check.mjs && node scripts/clinical-arm-bones-check.mjs && node scripts/msk-upper-check.mjs && node scripts/msk-body-check.mjs && node scripts/skeleton-check.mjs && node scripts/elbow-check.mjs && node scripts/joint-reference-check.mjs && node scripts/wrist-check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.0",
+    "@fontsource-variable/dm-sans": "5.3.0",
+    "lucide-react": "0.523.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "three": "0.184.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.184.1",
+    "meshoptimizer": "1.1.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.3",
+    "vitest": "3.2.7"
+  }
+}

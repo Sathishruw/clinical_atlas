@@ -1,0 +1,26 @@
+Clinical Twin upper-limb reference
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+
+Source and current license notice
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+https://creativecommons.org/licenses/by/4.0/
+
+Source citation
+Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K.
+BodyParts3D: 3D structure database for anatomical concepts.
+Nucleic Acids Res. 2009;37(Database issue):D782–D785. PMID 18835852.
+https://pubmed.ncbi.nlm.nih.gov/18835852/
+
+Clinical Twin converts selected structures from the BodyParts3D 4.0 is-a
+release. The conversion changes the coordinate basis and units, assigns a display
+palette, groups anatomical subdivisions, and re-encodes the meshes as GLB.
+The source pose and relative mesh positions are retained. The source release
+supplies mirrored left-side muscle and forearm membrane meshes. The anatomical
+model is a separate adult male educational reference.
+
+The upper-limb manifest records the original OBJ identifiers, extracted source
+file SHA-256 digests, anatomical labels, and converted asset digests.
+
+To regenerate from the public archive, extract the OBJ files and run
+node scripts/msk-upper-pipeline.mjs <path to extracted OBJ directory>

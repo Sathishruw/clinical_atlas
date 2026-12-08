@@ -1,0 +1,17 @@
+Whole-body muscle reference
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan.
+https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+
+Source BodyParts3D 3.0 (20110915), originally released as the BodyParts3D_3.0_obj_95 mesh collection.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+Mitsuhashi et al., Nucleic Acids Research 37 (2009), D782–D785. https://doi.org/10.1093/nar/gkn613
+
+The source GLB was curated by OrganUI from the BodyParts3D STL conversion at revision f0eeb6e843380cfe6b83797cf8c3e1af74de5e61.
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/f0eeb6e843380cfe6b83797cf8c3e1af74de5e61
+https://github.com/organui/muscles-3d/blob/1c746c36d12a78c5f3fd452dbe5d29ae869cad04/docs/MODEL_PROVENANCE.md
+https://github.com/organui/muscles-3d/blob/1c746c36d12a78c5f3fd452dbe5d29ae869cad04/public/models/ATTRIBUTION.md
+
+OrganUI selected, merged and simplified source meshes, changed their display scale and axes, recalculated normals, and applied illustrative materials. Clinical Twin keeps the mesh buffer, places the reference at its display floor, rescales it to metres, and adds region groups and selectable identifiers. Clinical Twin also separates the original triceps brachii and Achilles tendon triangles by anatomical side, with coordinates, normals and triangle winding preserved. The resulting muscle-body.glb retains the Creative Commons Attribution-Share Alike 2.1 Japan license. Preserve these credits and modification details when sharing the model or derived images. The application and unrelated anatomy assets have separate licensing.
+
+The geometry depicts a selected adult male educational reference. The triceps and Achilles tendons can be selected by side. Most other paired structures select together. Individual triceps heads remain available in the separately sourced Upper arm study.

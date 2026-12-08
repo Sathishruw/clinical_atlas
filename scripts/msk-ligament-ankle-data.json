@@ -1,0 +1,199 @@
+{
+  "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+  "transforms": {
+    "male": {
+      "left": {
+        "matrix": [
+          [
+            0.906196733,
+            0.42109874,
+            -0.03851405
+          ],
+          [
+            -0.033621785,
+            0.162545576,
+            0.98612804
+          ],
+          [
+            0.421517563,
+            -0.892331097,
+            0.161456361
+          ]
+        ],
+        "translationMillimeters": [
+          -281.027533,
+          -84.728882,
+          -43.038274
+        ],
+        "distalMillimeters": {
+          "tibia": {
+            "median": 2.95,
+            "p95": 5.36
+          },
+          "fibula": {
+            "median": 2.2,
+            "p95": 5.66
+          }
+        }
+      },
+      "right": {
+        "matrix": [
+          [
+            0.954400149,
+            -0.297444879,
+            0.025434208
+          ],
+          [
+            0.016878188,
+            0.138825095,
+            0.990173076
+          ],
+          [
+            -0.298052817,
+            -0.944592048,
+            0.137515022
+          ]
+        ],
+        "translationMillimeters": [
+          -198.752105,
+          -92.462043,
+          178.510435
+        ],
+        "distalMillimeters": {
+          "tibia": {
+            "median": 2.97,
+            "p95": 5.56
+          },
+          "fibula": {
+            "median": 2.37,
+            "p95": 5.2
+          }
+        }
+      }
+    },
+    "female": {
+      "left": {
+        "matrix": [
+          [
+            0.97714386,
+            -0.119912847,
+            -0.175530015
+          ],
+          [
+            0.179371131,
+            0.021942431,
+            0.983536744
+          ],
+          [
+            -0.114087136,
+            -0.992541908,
+            0.042949815
+          ]
+        ],
+        "translationMillimeters": [
+          -78.758699,
+          -138.469155,
+          196.741876
+        ],
+        "distalMillimeters": {
+          "tibia": {
+            "median": 2.52,
+            "p95": 6.89
+          },
+          "fibula": {
+            "median": 1.58,
+            "p95": 4.64
+          }
+        }
+      },
+      "right": {
+        "matrix": [
+          [
+            0.985643032,
+            -0.050628468,
+            0.161073187
+          ],
+          [
+            -0.15916108,
+            0.03979354,
+            0.986450315
+          ],
+          [
+            -0.056352141,
+            -0.997924462,
+            0.031164144
+          ]
+        ],
+        "translationMillimeters": [
+          -360.187645,
+          -53.34687,
+          201.18202
+        ],
+        "distalMillimeters": {
+          "tibia": {
+            "median": 2.11,
+            "p95": 4.93
+          },
+          "fibula": {
+            "median": 3.24,
+            "p95": 7.81
+          }
+        }
+      }
+    }
+  },
+  "meshes": {
+    "male": {
+      "talus-left": {
+        "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/TALUS_LEFT.stl",
+        "sha256": "14a82c161a41c912329cc4af77f98b24ec5f29e0bc63ac314acaa51a9cc4b48f"
+      },
+      "calcaneus-left": {
+        "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/CALCANEUS_LEFT.stl",
+        "sha256": "d5c031f6f1f0fec47ccaaa1a07cfbb2b5167178eedf5d03a9e28ab58182f1df2"
+      },
+      "navicular-left": {
+        "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/NAVICULAR_LEFT.stl",
+        "sha256": "10a85c7823c37fc81a715d0a2194185108f649897ed735fde6c81c4348e0193d"
+      },
+      "talus-right": {
+        "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_RIGHT/TALUS_RIGHT.stl",
+        "sha256": "94c4b4b16c430b06d9832b09d295810179a37880b33515d71a15c1ac7322dff3"
+      },
+      "calcaneus-right": {
+        "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_RIGHT/CALCANEUS_RIGHT.stl",
+        "sha256": "c49cd1a34d877bee9c0a70fe50e3c396bb3e019d78fd001fce13d4823588afb1"
+      },
+      "navicular-right": {
+        "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_RIGHT/NAVICULAR_RIGHT.stl",
+        "sha256": "e2f5b3d43e52b4e3ff21e0e3935a020d0af4375ab4205c72aa0c8134dff33bc2"
+      }
+    },
+    "female": {
+      "talus-left": {
+        "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/TALUS_LEFT.stl",
+        "sha256": "071a39d23b0f06f9c833f1cdcf1e04b0017fc27984e97fc286e4fb21ea11f517"
+      },
+      "calcaneus-left": {
+        "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/CALCANEUS_LEFT.stl",
+        "sha256": "d8f4e87cacbe730d6781276ac5764cd98bbc2bab417aec8afdf117088dff29f0"
+      },
+      "navicular-left": {
+        "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/NAVICULAR_LEFT.stl",
+        "sha256": "1e545c541717bc8f171660e592a2ceca8f5db7c1a03127d82fc729002486cec3"
+      },
+      "talus-right": {
+        "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/TALUS_RIGHT.stl",
+        "sha256": "6459e0c89cadf29e4bf84db35e4294e467088b29347f10f34a099426ceb6a0de"
+      },
+      "calcaneus-right": {
+        "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/CALCANEUS_RIGHT.stl",
+        "sha256": "5025e56aaf95725eddd0457c7fbddcaf2e2838ae2000824f2a53ba23f5cc134f"
+      },
+      "navicular-right": {
+        "path": "visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/NAVICULAR_RIGHT.stl",
+        "sha256": "194986d734d0ba88de86d926c5e3431d564bfce3d35db5bdc2ee44c27d841e75"
+      }
+    }
+  }
+}

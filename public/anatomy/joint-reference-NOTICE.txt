@@ -1,0 +1,41 @@
+Clinical Twin joints and ligaments reference
+
+Source
+Ana3D's Adult male, detailed atlas, derived from Z-Anatomy, versioned
+by the source file checksums in joint-reference-manifest.json.
+https://ana3d.app/en/atlas/z-anatomy/
+https://ana3d.app/en/sources-and-licences/
+
+Z-Anatomy, the libre 3D atlas of anatomy, by Gauthier Kervyn and
+contributors, CC BY-SA 4.0.
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+
+Z-Anatomy is based on BodyParts3D, © The Database Center for Life
+Science, CC BY-SA 2.1 Japan at the time of adaptation.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+
+Some source surfaces are identified in the published atlas as
+Open3DModel, the open anatomical 3D model of Leiden University Medical
+Center (LUMC), University Medical Center Utrecht, Maastricht University,
+and KU Leuven Campus Kulak and their collaborators, CC BY-SA 4.0.
+https://anatomytool.org/open3dmodel
+The source owner and node name are retained per mesh in the manifest.
+
+The 3D Anatomy project (Ana3D) converted the sources to compressed glTF.
+Clinical Twin selected meshes, baked the original source coordinates,
+reduced triangle counts where needed, recolored the surfaces, and
+exported separate glTF files for bones and ligaments. The source atlas's
+anatomical orientation and the relative alignment of its meshes are
+preserved. These are adult male educational atlas surfaces. Some
+named structures contain grouped surfaces. The files do not represent
+independent CT or MRI segmentation of each ligament and have no
+registration to the separate Visible Human CT skeleton models.
+
+License for the adapted geometry and its mesh catalogue
+Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Rebuild
+Obtain the three pinned public source files listed in the manifest,
+then run node scripts/joint-reference-pipeline.mjs <source-directory>.

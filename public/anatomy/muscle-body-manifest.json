@@ -1,0 +1,4925 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "BodyParts3D, Database Center for Life Science, curated by OrganUI",
+    "release": "3.0 (20110915)",
+    "license": "CC BY-SA 2.1 Japan",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+    "url": "https://github.com/organui/muscles-3d/blob/1c746c36d12a78c5f3fd452dbe5d29ae869cad04/docs/MODEL_PROVENANCE.md",
+    "note": "Adult male educational muscle reference. The triceps and Achilles tendons have selectable sides. Other paired structures generally display together.",
+    "noticeUrl": "/anatomy/muscle-body-NOTICE.txt",
+    "inputs": {
+      "muscles.glb": {
+        "url": "https://raw.githubusercontent.com/organui/muscles-3d/1c746c36d12a78c5f3fd452dbe5d29ae869cad04/public/models/muscles.glb",
+        "sha256": "615ed2cf0d5ca9aa63f30bb806a65c740ed2ab057463a19505e19eff2bf207ce"
+      },
+      "anatomy.ts": {
+        "url": "https://raw.githubusercontent.com/organui/muscles-3d/1c746c36d12a78c5f3fd452dbe5d29ae869cad04/src/anatomy.ts",
+        "sha256": "0f662d70f744a751c8291f2f71326bf239d7817404d0cbe9e2c93a9e694415b1"
+      }
+    }
+  },
+  "models": {
+    "male": {
+      "label": "Whole-body muscle reference",
+      "layers": {
+        "muscle-body": {
+          "url": "/anatomy/muscle-body.glb",
+          "bytes": 5728664,
+          "sha256": "a4e53001920aa7c8801abed9b6a867c6f6cb32a7050f6f38ca1d8ff869934f4f"
+        }
+      },
+      "structures": [
+        {
+          "id": "muscle-body-region-face-and-scalp",
+          "label": "Face and scalp",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-face-and-scalp",
+          "bounds": {
+            "min": [
+              -0.07785169780254364,
+              1.4435842037200928,
+              -0.10099345445632935
+            ],
+            "max": [
+              0.07782959938049316,
+              1.6465441584587097,
+              0.09773564338684082
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-frontalis",
+          "label": "Frontalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-frontalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.056376002728939056,
+              1.5463841557502747,
+              0.042171649634838104
+            ],
+            "max": [
+              0.05582139641046524,
+              1.6138342022895813,
+              0.08734564483165741
+            ]
+          },
+          "concept": "FMA:46757",
+          "sourceNodes": [
+            "FMA46759",
+            "FMA46760"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-occipitalis",
+          "label": "Occipitalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-occipitalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05908530205488205,
+              1.5285241603851318,
+              -0.10008181631565094
+            ],
+            "max": [
+              0.059335000813007355,
+              1.559984266757965,
+              -0.055516548454761505
+            ]
+          },
+          "concept": "FMA:46758",
+          "sourceNodes": [
+            "FMA46761",
+            "FMA46762"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-epicranial-aponeurosis",
+          "label": "Epicranial aponeurosis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-epicranial-aponeurosis",
+          "tissue": "connective tissue",
+          "bounds": {
+            "min": [
+              -0.06461670249700546,
+              1.5412641763687134,
+              -0.10099345445632935
+            ],
+            "max": [
+              0.06445709615945816,
+              1.6465441584587097,
+              0.08139964938163757
+            ]
+          },
+          "concept": "FMA:46768",
+          "sourceNodes": [
+            "FMA46768"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-temporoparietalis",
+          "label": "Temporoparietalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-temporoparietalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.07785169780254364,
+              1.518304169178009,
+              -0.06869465112686157
+            ],
+            "max": [
+              0.07782959938049316,
+              1.6178442239761353,
+              0.04431065917015076
+            ]
+          },
+          "concept": "FMA:46753",
+          "sourceNodes": [
+            "FMA46763",
+            "FMA46764"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-orbicularis-oculi",
+          "label": "Orbicularis oculi",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-orbicularis-oculi",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05152450129389763,
+              1.5111641883850098,
+              0.05460464954376221
+            ],
+            "max": [
+              0.05150309577584267,
+              1.559144139289856,
+              0.0848686546087265
+            ]
+          },
+          "concept": "FMA:46779",
+          "sourceNodes": [
+            "FMA46782",
+            "FMA46783",
+            "FMA46785",
+            "FMA46786"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-corrugator-supercilii",
+          "label": "Corrugator supercilii",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-corrugator-supercilii",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.030224502086639404,
+              1.5445942282676697,
+              0.07539665699005127
+            ],
+            "max": [
+              0.030293496325612068,
+              1.5631241202354431,
+              0.08223764598369598
+            ]
+          },
+          "concept": "FMA:46794",
+          "sourceNodes": [
+            "FMA46796",
+            "FMA46797"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-procerus",
+          "label": "Procerus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-procerus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.022193502634763718,
+              1.5366641879081726,
+              0.0816146582365036
+            ],
+            "max": [
+              0.022437596693634987,
+              1.5720542073249817,
+              0.08752664923667908
+            ]
+          },
+          "concept": "FMA:46769",
+          "sourceNodes": [
+            "FMA55610",
+            "FMA55611"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-nasalis",
+          "label": "Nasalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-nasalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.014188602566719055,
+              1.506944179534912,
+              0.0766526535153389
+            ],
+            "max": [
+              0.014338398352265358,
+              1.5459742546081543,
+              0.09773564338684082
+            ]
+          },
+          "concept": "FMA:46770",
+          "sourceNodes": [
+            "FMA55606",
+            "FMA55607"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-depressor-septi-nasi",
+          "label": "Depressor septi nasi",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-depressor-septi-nasi",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.01599450223147869,
+              1.4862242341041565,
+              0.07990765571594238
+            ],
+            "max": [
+              0.016217997297644615,
+              1.5017841458320618,
+              0.08727064728736877
+            ]
+          },
+          "concept": "FMA:46777",
+          "sourceNodes": [
+            "FMA55608",
+            "FMA55609"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-levator-labii-superioris-alaeque-nasi",
+          "label": "Levator labii superioris alaeque nasi",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-levator-labii-superioris-alaeque-nasi",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.015475902706384659,
+              1.5015341639518738,
+              0.07553665339946747
+            ],
+            "max": [
+              0.015486197546124458,
+              1.5297342538833618,
+              0.08257164806127548
+            ]
+          },
+          "concept": "FMA:46802",
+          "sourceNodes": [
+            "FMA46803",
+            "FMA46804"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-levator-labii-superioris",
+          "label": "Levator labii superioris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-levator-labii-superioris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0375543013215065,
+              1.4915441870689392,
+              0.06765065342187881
+            ],
+            "max": [
+              0.037563394755125046,
+              1.519534170627594,
+              0.08202365785837173
+            ]
+          },
+          "concept": "FMA:46805",
+          "sourceNodes": [
+            "FMA46806",
+            "FMA46807"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-zygomaticus-minor",
+          "label": "Zygomaticus minor",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-zygomaticus-minor",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04868140444159508,
+              1.490904152393341,
+              0.059073660522699356
+            ],
+            "max": [
+              0.04864399880170822,
+              1.5210742354393005,
+              0.08290364593267441
+            ]
+          },
+          "concept": "FMA:46811",
+          "sourceNodes": [
+            "FMA46814",
+            "FMA46815"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-zygomaticus-major",
+          "label": "Zygomaticus major",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-zygomaticus-major",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05361130088567734,
+              1.4693342447280884,
+              0.04961466044187546
+            ],
+            "max": [
+              0.05354839563369751,
+              1.5221241116523743,
+              0.07446864992380142
+            ]
+          },
+          "concept": "FMA:46810",
+          "sourceNodes": [
+            "FMA46812",
+            "FMA46813"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-levator-anguli-oris",
+          "label": "Levator anguli oris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-levator-anguli-oris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.02802950330078602,
+              1.4869041442871094,
+              0.06675265729427338
+            ],
+            "max": [
+              0.02809159830212593,
+              1.5065141320228577,
+              0.08168065547943115
+            ]
+          },
+          "concept": "FMA:46822",
+          "sourceNodes": [
+            "FMA46823",
+            "FMA46824"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-risorius",
+          "label": "Risorius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-risorius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0466402992606163,
+              1.461084246635437,
+              0.043453648686409
+            ],
+            "max": [
+              0.046659696847200394,
+              1.4866241216659546,
+              0.069981649518013
+            ]
+          },
+          "concept": "FMA:46838",
+          "sourceNodes": [
+            "FMA46839",
+            "FMA46840"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-orbicularis-oris",
+          "label": "Orbicularis oris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-orbicularis-oris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.03061080165207386,
+              1.4542442560195923,
+              0.06631865352392197
+            ],
+            "max": [
+              0.031074397265911102,
+              1.4978841543197632,
+              0.09296965599060059
+            ]
+          },
+          "concept": "FMA:46841",
+          "sourceNodes": [
+            "FMA46841"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-buccinator",
+          "label": "Buccinator",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-buccinator",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.03455590084195137,
+              1.4600542187690735,
+              0.04162265360355377
+            ],
+            "max": [
+              0.034589700400829315,
+              1.4951941967010498,
+              0.06950865685939789
+            ]
+          },
+          "concept": "FMA:46834",
+          "sourceNodes": [
+            "FMA46835",
+            "FMA46836"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-depressor-anguli-oris",
+          "label": "Depressor anguli oris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-depressor-anguli-oris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.03475530073046684,
+              1.4435842037200928,
+              0.05010464787483215
+            ],
+            "max": [
+              0.034666698426008224,
+              1.483934223651886,
+              0.07324264943599701
+            ]
+          },
+          "concept": "FMA:46828",
+          "sourceNodes": [
+            "FMA46829",
+            "FMA46830"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-depressor-labii-inferioris",
+          "label": "Depressor labii inferioris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-depressor-labii-inferioris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.02995540201663971,
+              1.4463242292404175,
+              0.0573696494102478
+            ],
+            "max": [
+              0.029894696548581123,
+              1.4746541380882263,
+              0.0837266594171524
+            ]
+          },
+          "concept": "FMA:46816",
+          "sourceNodes": [
+            "FMA46817",
+            "FMA46818"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-mentalis",
+          "label": "Mentalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-mentalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.013970701955258846,
+              1.443904161453247,
+              0.0738256573677063
+            ],
+            "max": [
+              0.013972696848213673,
+              1.4581841826438904,
+              0.08067765086889267
+            ]
+          },
+          "concept": "FMA:46825",
+          "sourceNodes": [
+            "FMA46826",
+            "FMA46827"
+          ],
+          "parentId": "muscle-body-region-face-and-scalp"
+        },
+        {
+          "id": "muscle-body-region-chewing",
+          "label": "Chewing",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-chewing",
+          "bounds": {
+            "min": [
+              -0.07424820214509964,
+              1.4576042294502258,
+              -0.047750648111104965
+            ],
+            "max": [
+              0.07433269172906876,
+              1.6024742126464844,
+              0.06253364682197571
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-masseter",
+          "label": "Masseter",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-masseter",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.060595400631427765,
+              1.4576042294502258,
+              0.009980648756027222
+            ],
+            "max": [
+              0.06057959794998169,
+              1.5220742225646973,
+              0.05553964525461197
+            ]
+          },
+          "concept": "FMA:48996",
+          "sourceNodes": [
+            "FMA49001",
+            "FMA49002",
+            "FMA49004",
+            "FMA49005"
+          ],
+          "parentId": "muscle-body-region-chewing"
+        },
+        {
+          "id": "muscle-body-temporalis",
+          "label": "Temporalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-temporalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.07424820214509964,
+              1.4902841448783875,
+              -0.047750648111104965
+            ],
+            "max": [
+              0.07433269172906876,
+              1.6024742126464844,
+              0.06253364682197571
+            ]
+          },
+          "concept": "FMA:49006",
+          "sourceNodes": [
+            "FMA49007",
+            "FMA49008"
+          ],
+          "parentId": "muscle-body-region-chewing"
+        },
+        {
+          "id": "muscle-body-medial-pterygoid",
+          "label": "Medial pterygoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-medial-pterygoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.035717301070690155,
+              1.4718042016029358,
+              0.011671651154756546
+            ],
+            "max": [
+              0.035490598529577255,
+              1.5194041728973389,
+              0.041479650884866714
+            ]
+          },
+          "concept": "FMA:49011",
+          "sourceNodes": [
+            "FMA49012",
+            "FMA49013"
+          ],
+          "parentId": "muscle-body-region-chewing"
+        },
+        {
+          "id": "muscle-body-lateral-pterygoid",
+          "label": "Lateral pterygoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-lateral-pterygoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04165470227599144,
+              1.4991241097450256,
+              0.008401654660701752
+            ],
+            "max": [
+              0.041717298328876495,
+              1.527084231376648,
+              0.03226965665817261
+            ]
+          },
+          "concept": "FMA:49015",
+          "sourceNodes": [
+            "FMA49022",
+            "FMA49023",
+            "FMA49024",
+            "FMA49025"
+          ],
+          "parentId": "muscle-body-region-chewing"
+        },
+        {
+          "id": "muscle-body-region-neck",
+          "label": "Neck",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-neck",
+          "bounds": {
+            "min": [
+              -0.13638800382614136,
+              1.3307342529296875,
+              -0.05700864642858505
+            ],
+            "max": [
+              0.13662399351596832,
+              1.5186042189598083,
+              0.0817936435341835
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-platysma",
+          "label": "Platysma",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-platysma",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13638800382614136,
+              1.3483442068099976,
+              -0.03839555010199547
+            ],
+            "max": [
+              0.13662399351596832,
+              1.4857442378997803,
+              0.0817936435341835
+            ]
+          },
+          "concept": "FMA:45738",
+          "sourceNodes": [
+            "FMA45739",
+            "FMA45740"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-sternocleidomastoid",
+          "label": "Sternocleidomastoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-sternocleidomastoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05916540324687958,
+              1.3316341638565063,
+              -0.04693425074219704
+            ],
+            "max": [
+              0.05907459557056427,
+              1.5186042189598083,
+              0.06311865895986557
+            ]
+          },
+          "concept": "FMA:13407",
+          "sourceNodes": [
+            "FMA13408",
+            "FMA13409"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-digastric",
+          "label": "Digastric",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-digastric",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05697500333189964,
+              1.4449642300605774,
+              -0.024242648854851723
+            ],
+            "max": [
+              0.05697469785809517,
+              1.510124146938324,
+              0.06820065528154373
+            ]
+          },
+          "concept": "FMA:46291",
+          "sourceNodes": [
+            "FMA46304",
+            "FMA46305",
+            "FMA46306",
+            "FMA46307"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-stylohyoid",
+          "label": "Stylohyoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-stylohyoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04005640372633934,
+              1.4447741508483887,
+              -0.005530749447643757
+            ],
+            "max": [
+              0.03985599800944328,
+              1.505174160003662,
+              0.033924657851457596
+            ]
+          },
+          "concept": "FMA:9625",
+          "sourceNodes": [
+            "FMA45826",
+            "FMA45827"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-mylohyoid",
+          "label": "Mylohyoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-mylohyoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.026164503768086433,
+              1.446804165840149,
+              0.031749654561281204
+            ],
+            "max": [
+              0.026106098666787148,
+              1.4711142182350159,
+              0.0683816596865654
+            ]
+          },
+          "concept": "FMA:46320",
+          "sourceNodes": [
+            "FMA46321",
+            "FMA46322"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-geniohyoid",
+          "label": "Geniohyoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-geniohyoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.010765302926301956,
+              1.446304202079773,
+              0.02971464954316616
+            ],
+            "max": [
+              0.010787897743284702,
+              1.4561341404914856,
+              0.0684676542878151
+            ]
+          },
+          "concept": "FMA:46325",
+          "sourceNodes": [
+            "FMA46326",
+            "FMA46327"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-sternohyoid",
+          "label": "Sternohyoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-sternohyoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.026492301374673843,
+              1.338754117488861,
+              0.018474651500582695
+            ],
+            "max": [
+              0.02639959752559662,
+              1.4433941841125488,
+              0.03650665655732155
+            ]
+          },
+          "concept": "FMA:13341",
+          "sourceNodes": [
+            "FMA13346",
+            "FMA13347"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-omohyoid",
+          "label": "Omohyoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-omohyoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.09978700429201126,
+              1.3406641483306885,
+              -0.05700864642858505
+            ],
+            "max": [
+              0.09983159601688385,
+              1.443714201450348,
+              0.03323865309357643
+            ]
+          },
+          "concept": "FMA:13342",
+          "sourceNodes": [
+            "FMA13348",
+            "FMA13349"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-sternothyroid",
+          "label": "Sternothyroid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-sternothyroid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.02159770205616951,
+              1.3307342529296875,
+              0.008867650292813778
+            ],
+            "max": [
+              0.021648896858096123,
+              1.4264342188835144,
+              0.03770964592695236
+            ]
+          },
+          "concept": "FMA:13343",
+          "sourceNodes": [
+            "FMA13350",
+            "FMA13351"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-thyrohyoid",
+          "label": "Thyrohyoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-thyrohyoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.01912880316376686,
+              1.4133341908454895,
+              0.007770650088787079
+            ],
+            "max": [
+              0.01915869675576687,
+              1.4430742263793945,
+              0.031995657831430435
+            ]
+          },
+          "concept": "FMA:13344",
+          "sourceNodes": [
+            "FMA13352",
+            "FMA13353"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-scalenus-anterior",
+          "label": "Scalenus anterior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-scalenus-anterior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05307770147919655,
+              1.3594041466712952,
+              -0.00893594603985548
+            ],
+            "max": [
+              0.05302739888429642,
+              1.439494252204895,
+              0.008927655406296253
+            ]
+          },
+          "concept": "FMA:13385",
+          "sourceNodes": [
+            "FMA13392",
+            "FMA13393"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-scalenus-medius",
+          "label": "Scalenus medius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-scalenus-medius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05203980207443237,
+              1.3678141832351685,
+              -0.02500464953482151
+            ],
+            "max": [
+              0.051819995045661926,
+              1.463104248046875,
+              -0.0008704481297172606
+            ]
+          },
+          "concept": "FMA:13386",
+          "sourceNodes": [
+            "FMA13390",
+            "FMA13391"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-scalenus-posterior",
+          "label": "Scalenus posterior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-scalenus-posterior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.06765960156917572,
+              1.3718642592430115,
+              -0.03755524754524231
+            ],
+            "max": [
+              0.06756430119276047,
+              1.423834204673767,
+              -0.011212649755179882
+            ]
+          },
+          "concept": "FMA:13387",
+          "sourceNodes": [
+            "FMA13388",
+            "FMA13389"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-longus-colli",
+          "label": "Longus colli",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-longus-colli",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.025268901139497757,
+              1.3368242383003235,
+              -0.027580050751566887
+            ],
+            "max": [
+              0.025204196572303772,
+              1.4891842007637024,
+              0.005432652309536934
+            ]
+          },
+          "concept": "FMA:13370",
+          "sourceNodes": [
+            "FMA46283",
+            "FMA46284",
+            "FMA46285",
+            "FMA46286",
+            "FMA46287",
+            "FMA46288"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-longus-capitis",
+          "label": "Longus capitis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-longus-capitis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.025248102843761444,
+              1.4061741828918457,
+              -0.009430751204490662
+            ],
+            "max": [
+              0.025275997817516327,
+              1.5125741958618164,
+              0.007043652702122927
+            ]
+          },
+          "concept": "FMA:46308",
+          "sourceNodes": [
+            "FMA46309",
+            "FMA46310"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-rectus-capitis-anterior",
+          "label": "Rectus capitis anterior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rectus-capitis-anterior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.027188701555132866,
+              1.4897941946983337,
+              -0.005092944018542767
+            ],
+            "max": [
+              0.027247097343206406,
+              1.5095341801643372,
+              0.0013734559761360288
+            ]
+          },
+          "concept": "FMA:46312",
+          "sourceNodes": [
+            "FMA46313",
+            "FMA46314"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-rectus-capitis-lateralis",
+          "label": "Rectus capitis lateralis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rectus-capitis-lateralis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.040333401411771774,
+              1.4853342175483704,
+              -0.02373264543712139
+            ],
+            "max": [
+              0.040334999561309814,
+              1.5059842467308044,
+              -0.006884547416120768
+            ]
+          },
+          "concept": "FMA:46316",
+          "sourceNodes": [
+            "FMA46317",
+            "FMA46318"
+          ],
+          "parentId": "muscle-body-region-neck"
+        },
+        {
+          "id": "muscle-body-region-back",
+          "label": "Back",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-back",
+          "bounds": {
+            "min": [
+              -0.17885799705982208,
+              0.8489611707627773,
+              -0.12517765164375305
+            ],
+            "max": [
+              0.17940199375152588,
+              1.5181341171264648,
+              0.0010663500288501382
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-trapezius",
+          "label": "Trapezius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-trapezius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.16195499897003174,
+              1.077984243631363,
+              -0.12517765164375305
+            ],
+            "max": [
+              0.1626020073890686,
+              1.5181341171264648,
+              0.0010663500288501382
+            ]
+          },
+          "concept": "FMA:9626",
+          "sourceNodes": [
+            "FMA33581",
+            "FMA33583",
+            "FMA33584",
+            "FMA33585",
+            "FMA33586",
+            "FMA33587"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-latissimus-dorsi",
+          "label": "Latissimus dorsi",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-latissimus-dorsi",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.17885799705982208,
+              0.8955432027578354,
+              -0.11524494737386703
+            ],
+            "max": [
+              0.17940199375152588,
+              1.2924942672252655,
+              -0.015999644994735718
+            ]
+          },
+          "concept": "FMA:13357",
+          "sourceNodes": [
+            "FMA13358",
+            "FMA13359"
+          ],
+          "aliases": [
+            "lats"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-levator-scapulae",
+          "label": "Levator scapulae",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-levator-scapulae",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.08323889970779419,
+              1.3358342051506042,
+              -0.0912385955452919
+            ],
+            "max": [
+              0.08383669704198837,
+              1.4836042523384094,
+              -0.008368250913918018
+            ]
+          },
+          "concept": "FMA:32519",
+          "sourceNodes": [
+            "FMA32540",
+            "FMA32541"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-rhomboid-major",
+          "label": "Rhomboid major",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rhomboid-major",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.08474300056695938,
+              1.2127242386341095,
+              -0.10881134867668152
+            ],
+            "max": [
+              0.0854019969701767,
+              1.3870341777801514,
+              -0.0770113468170166
+            ]
+          },
+          "concept": "FMA:13379",
+          "sourceNodes": [
+            "FMA13381",
+            "FMA13382"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-rhomboid-minor",
+          "label": "Rhomboid minor",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rhomboid-minor",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0620030015707016,
+              1.310034155845642,
+              -0.09821134805679321
+            ],
+            "max": [
+              0.06277419626712799,
+              1.407234251499176,
+              -0.062011346220970154
+            ]
+          },
+          "concept": "FMA:13380",
+          "sourceNodes": [
+            "FMA13383",
+            "FMA13384"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-serratus-posterior-superior",
+          "label": "Serratus posterior superior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-serratus-posterior-superior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10050900280475616,
+              1.2894341945648193,
+              -0.08999631553888321
+            ],
+            "max": [
+              0.10111599415540695,
+              1.4106841683387756,
+              -0.02618994377553463
+            ]
+          },
+          "concept": "FMA:13401",
+          "sourceNodes": [
+            "FMA13403",
+            "FMA13404"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-serratus-posterior-inferior",
+          "label": "Serratus posterior inferior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-serratus-posterior-inferior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10734300315380096,
+              0.9825482070446014,
+              -0.09100665897130966
+            ],
+            "max": [
+              0.10800199955701828,
+              1.155424177646637,
+              -0.05519384518265724
+            ]
+          },
+          "concept": "FMA:13402",
+          "sourceNodes": [
+            "FMA13405",
+            "FMA13406"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-splenius-capitis",
+          "label": "Splenius capitis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-splenius-capitis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.05859220027923584,
+              1.3079542219638824,
+              -0.09912540763616562
+            ],
+            "max": [
+              0.05915979668498039,
+              1.5165842175483704,
+              -0.017437946051359177
+            ]
+          },
+          "concept": "FMA:22653",
+          "sourceNodes": [
+            "FMA22728",
+            "FMA22729"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-splenius-cervicis",
+          "label": "Splenius cervicis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-splenius-cervicis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.041038304567337036,
+              1.2378342151641846,
+              -0.10015789419412613
+            ],
+            "max": [
+              0.041675396263599396,
+              1.4873941540718079,
+              -0.010959750041365623
+            ]
+          },
+          "concept": "FMA:22681",
+          "sourceNodes": [
+            "FMA22726",
+            "FMA22727"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-iliocostalis",
+          "label": "Iliocostalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-iliocostalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10133100301027298,
+              0.8489611707627773,
+              -0.09862680733203888
+            ],
+            "max": [
+              0.10113299638032913,
+              1.438034176826477,
+              -0.009012347087264061
+            ]
+          },
+          "concept": "FMA:77177",
+          "sourceNodes": [
+            "FMA22740",
+            "FMA22741",
+            "FMA22742",
+            "FMA22743",
+            "FMA22744",
+            "FMA22745"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-longissimus",
+          "label": "Longissimus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-longissimus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.06790310144424438,
+              0.8658101707696915,
+              -0.0976710170507431
+            ],
+            "max": [
+              0.06792479753494263,
+              1.513504147529602,
+              -0.009890047833323479
+            ]
+          },
+          "concept": "FMA:77178",
+          "sourceNodes": [
+            "FMA22751",
+            "FMA22753",
+            "FMA22754",
+            "FMA22756",
+            "FMA22757",
+            "FMA22758"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-spinalis",
+          "label": "Spinalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-spinalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.011214901693165302,
+              0.9952122122049332,
+              -0.0987396165728569
+            ],
+            "max": [
+              0.011208297684788704,
+              1.4584441781044006,
+              -0.041712649166584015
+            ]
+          },
+          "concept": "FMA:77179",
+          "sourceNodes": [
+            "FMA22779",
+            "FMA22780",
+            "FMA22781",
+            "FMA22782"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-semispinalis",
+          "label": "Semispinalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-semispinalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.042878903448581696,
+              1.1068442165851593,
+              -0.09512204676866531
+            ],
+            "max": [
+              0.042656999081373215,
+              1.5163941383361816,
+              -0.019339945167303085
+            ]
+          },
+          "concept": "FMA:22823",
+          "sourceNodes": [
+            "FMA22872",
+            "FMA22873",
+            "FMA22874",
+            "FMA22875",
+            "FMA22876",
+            "FMA22877"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-multifidus",
+          "label": "Multifidus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-multifidus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.03734300285577774,
+              0.8503892105072737,
+              -0.09176135063171387
+            ],
+            "max": [
+              0.03748279809951782,
+              1.465434193611145,
+              -0.026884349063038826
+            ]
+          },
+          "concept": "FMA:22827",
+          "sourceNodes": [
+            "FMA22878",
+            "FMA22879"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-rotatores",
+          "label": "Rotatores",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rotatores",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04442340135574341,
+              0.9549212008714676,
+              -0.08852540701627731
+            ],
+            "max": [
+              0.04222739860415459,
+              1.4830241799354553,
+              -0.02229134738445282
+            ]
+          },
+          "sourceNodes": [
+            "FMA81752",
+            "FMA81753",
+            "FMA23083",
+            "FMA23089",
+            "FMA23090"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-interspinales",
+          "label": "Interspinales",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-interspinales",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.007232522591948509,
+              0.9492911845445633,
+              -0.09472475945949554
+            ],
+            "max": [
+              0.007213197648525238,
+              1.4831441640853882,
+              -0.04060054570436478
+            ]
+          },
+          "sourceNodes": [
+            "FMA71307",
+            "FMA71308",
+            "FMA71309"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-intertransversarii",
+          "label": "Intertransversarii",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-intertransversarii",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.047129303216934204,
+              0.9526442140340805,
+              -0.05414194613695145
+            ],
+            "max": [
+              0.045466795563697815,
+              1.4875742197036743,
+              -0.005014345981180668
+            ]
+          },
+          "sourceNodes": [
+            "FMA71442",
+            "FMA71443",
+            "FMA71444",
+            "FMA76775"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-levatores-costarum",
+          "label": "Levatores costarum",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-levatores-costarum",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0743430033326149,
+              1.0827641487121582,
+              -0.09381134808063507
+            ],
+            "max": [
+              0.07424090057611465,
+              1.4019842147827148,
+              -0.022806651890277863
+            ]
+          },
+          "sourceNodes": [
+            "FMA74075",
+            "FMA74076",
+            "FMA74077",
+            "FMA74078"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-rectus-capitis-posterior-major",
+          "label": "Rectus capitis posterior major",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rectus-capitis-posterior-major",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.03421600162982941,
+              1.4598041772842407,
+              -0.058724645525217056
+            ],
+            "max": [
+              0.03417769446969032,
+              1.5048442482948303,
+              -0.03427885100245476
+            ]
+          },
+          "concept": "FMA:32525",
+          "sourceNodes": [
+            "FMA32530",
+            "FMA32531"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-rectus-capitis-posterior-minor",
+          "label": "Rectus capitis posterior minor",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rectus-capitis-posterior-minor",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.022751402109861374,
+              1.4830541610717773,
+              -0.06546864658594131
+            ],
+            "max": [
+              0.022728297859430313,
+              1.5082741379737854,
+              -0.04106864705681801
+            ]
+          },
+          "concept": "FMA:32526",
+          "sourceNodes": [
+            "FMA32532",
+            "FMA32533"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-obliquus-capitis-superior",
+          "label": "Obliquus capitis superior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-obliquus-capitis-superior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04125530272722244,
+              1.4855341911315918,
+              -0.06257964670658112
+            ],
+            "max": [
+              0.04127869755029678,
+              1.5077442526817322,
+              -0.014354648068547249
+            ]
+          },
+          "concept": "FMA:32527",
+          "sourceNodes": [
+            "FMA32534",
+            "FMA32535"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-obliquus-capitis-inferior",
+          "label": "Obliquus capitis inferior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-obliquus-capitis-inferior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04012330248951912,
+              1.4558741450309753,
+              -0.049227550625801086
+            ],
+            "max": [
+              0.04021510109305382,
+              1.4863642454147339,
+              -0.012668551877140999
+            ]
+          },
+          "concept": "FMA:32528",
+          "sourceNodes": [
+            "FMA32536",
+            "FMA32537"
+          ],
+          "parentId": "muscle-body-region-back"
+        },
+        {
+          "id": "muscle-body-region-chest",
+          "label": "Chest",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-chest",
+          "bounds": {
+            "min": [
+              -0.1934479922056198,
+              1.0004341900348663,
+              -0.10601134598255157
+            ],
+            "max": [
+              0.19332198798656464,
+              1.3889842629432678,
+              0.12346864491701126
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-pectoralis-major",
+          "label": "Pectoralis major",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pectoralis-major",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1934479922056198,
+              1.1279341876506805,
+              -0.015265246853232384
+            ],
+            "max": [
+              0.19332198798656464,
+              1.358114242553711,
+              0.12346864491701126
+            ]
+          },
+          "concept": "FMA:9627",
+          "sourceNodes": [
+            "FMA34690",
+            "FMA34691",
+            "FMA79979",
+            "FMA79980",
+            "FMA45874",
+            "FMA45875"
+          ],
+          "aliases": [
+            "pecs",
+            "chest muscle"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-pectoralis-minor",
+          "label": "Pectoralis minor",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pectoralis-minor",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13090300559997559,
+              1.214624136686325,
+              -0.01725354976952076
+            ],
+            "max": [
+              0.1308169960975647,
+              1.3492541313171387,
+              0.07444365322589874
+            ]
+          },
+          "concept": "FMA:13109",
+          "sourceNodes": [
+            "FMA13375",
+            "FMA13376"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-subclavius",
+          "label": "Subclavius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-subclavius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.09830009937286377,
+              1.3341741561889648,
+              -0.011403750628232956
+            ],
+            "max": [
+              0.09829989820718765,
+              1.3612142205238342,
+              0.04817865416407585
+            ]
+          },
+          "concept": "FMA:13410",
+          "sourceNodes": [
+            "FMA13411",
+            "FMA13412"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-serratus-anterior",
+          "label": "Serratus anterior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-serratus-anterior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.14378800988197327,
+              1.1050341725349426,
+              -0.10601134598255157
+            ],
+            "max": [
+              0.14338698983192444,
+              1.3706641793251038,
+              0.06058865785598755
+            ]
+          },
+          "concept": "FMA:13397",
+          "sourceNodes": [
+            "FMA13398",
+            "FMA13399"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-external-intercostals",
+          "label": "External intercostals",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-external-intercostals",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1364230066537857,
+              1.0290341675281525,
+              -0.09365978837013245
+            ],
+            "max": [
+              0.1364709883928299,
+              1.3889842629432678,
+              0.09498865157365799
+            ]
+          },
+          "concept": "FMA:9756",
+          "sourceNodes": [
+            "FMA9756"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-internal-intercostals",
+          "label": "Internal intercostals",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-internal-intercostals",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1343429982662201,
+              1.0368342250585556,
+              -0.0903472900390625
+            ],
+            "max": [
+              0.13458000123500824,
+              1.3563841581344604,
+              0.10944664478302002
+            ]
+          },
+          "concept": "FMA:9757",
+          "sourceNodes": [
+            "FMA9757"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-innermost-intercostals",
+          "label": "Innermost intercostals",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-innermost-intercostals",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1307239979505539,
+              1.0429842472076416,
+              -0.08688684552907944
+            ],
+            "max": [
+              0.13072700798511505,
+              1.35735422372818,
+              0.0946846529841423
+            ]
+          },
+          "concept": "FMA:9758",
+          "sourceNodes": [
+            "FMA9758"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-transversus-thoracis",
+          "label": "Transversus thoracis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-transversus-thoracis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.08502010256052017,
+              1.1631341576576233,
+              0.05368366092443466
+            ],
+            "max": [
+              0.08503740280866623,
+              1.3069842457771301,
+              0.10263965278863907
+            ]
+          },
+          "concept": "FMA:9760",
+          "sourceNodes": [
+            "FMA9761",
+            "FMA9762"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-diaphragm",
+          "label": "Diaphragm",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-diaphragm",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12204000353813171,
+              1.0004341900348663,
+              -0.0642019510269165
+            ],
+            "max": [
+              0.12136000394821167,
+              1.2155641913414001,
+              0.09962965548038483
+            ]
+          },
+          "concept": "FMA:13295",
+          "sourceNodes": [
+            "FMA13295"
+          ],
+          "parentId": "muscle-body-region-chest"
+        },
+        {
+          "id": "muscle-body-region-abdomen",
+          "label": "Abdomen",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-abdomen",
+          "bounds": {
+            "min": [
+              -0.13844799995422363,
+              0.8077191673219204,
+              -0.0706496462225914
+            ],
+            "max": [
+              0.13857999444007874,
+              1.23467418551445,
+              0.12158865481615067
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-rectus-abdominis",
+          "label": "Rectus abdominis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rectus-abdominis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.07871020585298538,
+              0.8162542013451457,
+              0.04447764903306961
+            ],
+            "max": [
+              0.07879289984703064,
+              1.2112342417240143,
+              0.11680866032838821
+            ]
+          },
+          "concept": "FMA:9628",
+          "sourceNodes": [
+            "FMA13377",
+            "FMA13378"
+          ],
+          "aliases": [
+            "abs",
+            "abdominal muscle"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-pyramidalis",
+          "label": "Pyramidalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pyramidalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.030025802552700043,
+              0.8167911889031529,
+              0.047330647706985474
+            ],
+            "max": [
+              0.030030397698283195,
+              0.8860341683030128,
+              0.07313365489244461
+            ]
+          },
+          "concept": "FMA:15568",
+          "sourceNodes": [
+            "FMA22346",
+            "FMA22347"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-linea-alba",
+          "label": "Linea alba",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-linea-alba",
+          "tissue": "connective tissue",
+          "bounds": {
+            "min": [
+              -0.008651591837406158,
+              0.8077191673219204,
+              0.03898865357041359
+            ],
+            "max": [
+              0.00822340790182352,
+              1.191044181585312,
+              0.11250865459442139
+            ]
+          },
+          "concept": "FMA:11336",
+          "sourceNodes": [
+            "FMA11336"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-external-oblique",
+          "label": "External oblique",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-external-oblique",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13844799995422363,
+              0.8162482199259102,
+              -0.05829104781150818
+            ],
+            "max": [
+              0.13857999444007874,
+              1.23467418551445,
+              0.12158865481615067
+            ]
+          },
+          "concept": "FMA:13335",
+          "sourceNodes": [
+            "FMA13336",
+            "FMA13337"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-internal-oblique",
+          "label": "Internal oblique",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-internal-oblique",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12306000292301178,
+              0.8162722066044807,
+              -0.05069294571876526
+            ],
+            "max": [
+              0.1232839971780777,
+              1.1944341957569122,
+              0.11910365521907806
+            ]
+          },
+          "concept": "FMA:13891",
+          "sourceNodes": [
+            "FMA13892",
+            "FMA13893"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-transversus-abdominis",
+          "label": "Transversus abdominis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-transversus-abdominis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12834900617599487,
+              0.8080571796745062,
+              -0.06032584607601166
+            ],
+            "max": [
+              0.12828399240970612,
+              1.2154542207717896,
+              0.1016196459531784
+            ]
+          },
+          "concept": "FMA:15570",
+          "sourceNodes": [
+            "FMA22344",
+            "FMA22345"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-quadratus-lumborum",
+          "label": "Quadratus lumborum",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-quadratus-lumborum",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.06673750281333923,
+              0.9038931801915169,
+              -0.0706496462225914
+            ],
+            "max": [
+              0.06643899530172348,
+              1.1037142276763916,
+              -0.02701134793460369
+            ]
+          },
+          "concept": "FMA:15569",
+          "sourceNodes": [
+            "FMA22348",
+            "FMA22349"
+          ],
+          "parentId": "muscle-body-region-abdomen"
+        },
+        {
+          "id": "muscle-body-region-pelvic-floor",
+          "label": "Pelvic floor",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-pelvic-floor",
+          "bounds": {
+            "min": [
+              -0.04517360404133797,
+              0.7680881842970848,
+              -0.07409104704856873
+            ],
+            "max": [
+              0.04505699872970581,
+              0.8430201932787895,
+              0.020588651299476624
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-pubococcygeus",
+          "label": "Pubococcygeus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pubococcygeus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.03212220221757889,
+              0.7819401770830154,
+              -0.07202974706888199
+            ],
+            "max": [
+              0.03185369819402695,
+              0.8284321799874306,
+              0.018407650291919708
+            ]
+          },
+          "concept": "FMA:19090",
+          "sourceNodes": [
+            "FMA45854",
+            "FMA45855"
+          ],
+          "parentId": "muscle-body-region-pelvic-floor"
+        },
+        {
+          "id": "muscle-body-puborectalis",
+          "label": "Puborectalis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-puborectalis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.029341401532292366,
+              0.7777482196688652,
+              -0.0607963465154171
+            ],
+            "max": [
+              0.029346097260713577,
+              0.8068342190235853,
+              0.020588651299476624
+            ]
+          },
+          "concept": "FMA:19091",
+          "sourceNodes": [
+            "FMA45856",
+            "FMA45857"
+          ],
+          "parentId": "muscle-body-region-pelvic-floor"
+        },
+        {
+          "id": "muscle-body-iliococcygeus",
+          "label": "Iliococcygeus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-iliococcygeus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0444227010011673,
+              0.7904982194304466,
+              -0.06719104945659637
+            ],
+            "max": [
+              0.0444272980093956,
+              0.8336951807141304,
+              0.005788655485957861
+            ]
+          },
+          "concept": "FMA:19092",
+          "sourceNodes": [
+            "FMA45858",
+            "FMA45859"
+          ],
+          "parentId": "muscle-body-region-pelvic-floor"
+        },
+        {
+          "id": "muscle-body-coccygeus",
+          "label": "Coccygeus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-coccygeus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.04517360404133797,
+              0.8032341822981834,
+              -0.07409104704856873
+            ],
+            "max": [
+              0.04505699872970581,
+              0.8430201932787895,
+              -0.04608224704861641
+            ]
+          },
+          "concept": "FMA:19088",
+          "sourceNodes": [
+            "FMA46443",
+            "FMA46444"
+          ],
+          "parentId": "muscle-body-region-pelvic-floor"
+        },
+        {
+          "id": "muscle-body-external-anal-sphincter",
+          "label": "External anal sphincter",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-external-anal-sphincter",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.011655702255666256,
+              0.7680881842970848,
+              -0.06496744602918625
+            ],
+            "max": [
+              0.011632096953690052,
+              0.7890831790864468,
+              -0.042961347848176956
+            ]
+          },
+          "concept": "FMA:21930",
+          "sourceNodes": [
+            "FMA21930"
+          ],
+          "parentId": "muscle-body-region-pelvic-floor"
+        },
+        {
+          "id": "muscle-body-region-shoulder",
+          "label": "Shoulder",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-shoulder",
+          "bounds": {
+            "min": [
+              -0.22743000090122223,
+              1.2044842541217804,
+              -0.11249645054340363
+            ],
+            "max": [
+              0.22737199068069458,
+              1.3716341257095337,
+              0.020640652626752853
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-deltoid",
+          "label": "Deltoid",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-deltoid",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.22743000090122223,
+              1.2044842541217804,
+              -0.09883131831884384
+            ],
+            "max": [
+              0.22737199068069458,
+              1.3716341257095337,
+              0.020640652626752853
+            ]
+          },
+          "concept": "FMA:32521",
+          "sourceNodes": [
+            "FMA34680",
+            "FMA34681",
+            "FMA34682",
+            "FMA34683",
+            "FMA34684",
+            "FMA34685"
+          ],
+          "parentId": "muscle-body-region-shoulder"
+        },
+        {
+          "id": "muscle-body-supraspinatus",
+          "label": "Supraspinatus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-supraspinatus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.18830500543117523,
+              1.3284241557121277,
+              -0.09214404970407486
+            ],
+            "max": [
+              0.18841199576854706,
+              1.3598442077636719,
+              -0.01008404791355133
+            ]
+          },
+          "concept": "FMA:9629",
+          "sourceNodes": [
+            "FMA32544",
+            "FMA32545"
+          ],
+          "parentId": "muscle-body-region-shoulder"
+        },
+        {
+          "id": "muscle-body-infraspinatus",
+          "label": "Infraspinatus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-infraspinatus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.18928100168704987,
+              1.2385541796684265,
+              -0.11249645054340363
+            ],
+            "max": [
+              0.18930399417877197,
+              1.3484642505645752,
+              -0.023737650364637375
+            ]
+          },
+          "concept": "FMA:32546",
+          "sourceNodes": [
+            "FMA32547",
+            "FMA32548"
+          ],
+          "parentId": "muscle-body-region-shoulder"
+        },
+        {
+          "id": "muscle-body-teres-minor",
+          "label": "Teres minor",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-teres-minor",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1909170001745224,
+              1.2469642162322998,
+              -0.09330006688833237
+            ],
+            "max": [
+              0.1909089982509613,
+              1.3336741924285889,
+              -0.01988004520535469
+            ]
+          },
+          "concept": "FMA:32550",
+          "sourceNodes": [
+            "FMA32553",
+            "FMA32554"
+          ],
+          "parentId": "muscle-body-region-shoulder"
+        },
+        {
+          "id": "muscle-body-teres-major",
+          "label": "Teres major",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-teres-major",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1721009910106659,
+              1.2151541709899902,
+              -0.10797005146741867
+            ],
+            "max": [
+              0.1718830019235611,
+              1.30208420753479,
+              -0.021204952150583267
+            ]
+          },
+          "concept": "FMA:32549",
+          "sourceNodes": [
+            "FMA32551",
+            "FMA32552"
+          ],
+          "parentId": "muscle-body-region-shoulder"
+        },
+        {
+          "id": "muscle-body-subscapularis",
+          "label": "Subscapularis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-subscapularis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.16475199162960052,
+              1.2304441928863525,
+              -0.10204801708459854
+            ],
+            "max": [
+              0.16460800170898438,
+              1.3411241173744202,
+              -0.0005471449112519622
+            ]
+          },
+          "concept": "FMA:13413",
+          "sourceNodes": [
+            "FMA13414",
+            "FMA13415"
+          ],
+          "parentId": "muscle-body-region-shoulder"
+        },
+        {
+          "id": "muscle-body-region-upper-arm",
+          "label": "Upper arm",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-upper-arm",
+          "bounds": {
+            "min": [
+              -0.23506499826908112,
+              0.976202204823494,
+              -0.08199844509363174
+            ],
+            "max": [
+              0.23494599759578705,
+              1.356564223766327,
+              0.008924649097025394
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-biceps-brachii",
+          "label": "Biceps brachii",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-biceps-brachii",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.22985000908374786,
+              1.0114841759204865,
+              -0.03903984650969505
+            ],
+            "max": [
+              0.22992900013923645,
+              1.356564223766327,
+              0.008924649097025394
+            ]
+          },
+          "concept": "FMA:37670",
+          "sourceNodes": [
+            "FMA37684",
+            "FMA37685",
+            "FMA37686",
+            "FMA37687"
+          ],
+          "aliases": [
+            "biceps",
+            "bicep"
+          ],
+          "parentId": "muscle-body-region-upper-arm"
+        },
+        {
+          "id": "muscle-body-brachialis",
+          "label": "Brachialis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-brachialis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.23506499826908112,
+              1.0120941698551178,
+              -0.040311548858881
+            ],
+            "max": [
+              0.23494599759578705,
+              1.2369341850280762,
+              -0.01361224614083767
+            ]
+          },
+          "concept": "FMA:37667",
+          "sourceNodes": [
+            "FMA37668",
+            "FMA37669"
+          ],
+          "parentId": "muscle-body-region-upper-arm"
+        },
+        {
+          "id": "muscle-body-coracobrachialis",
+          "label": "Coracobrachialis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-coracobrachialis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.18942399322986603,
+              1.1873041987419128,
+              -0.03384054824709892
+            ],
+            "max": [
+              0.18924500048160553,
+              1.3403642773628235,
+              -0.00008884716226020828
+            ]
+          },
+          "concept": "FMA:37664",
+          "sourceNodes": [
+            "FMA37665",
+            "FMA37666"
+          ],
+          "parentId": "muscle-body-region-upper-arm"
+        },
+        {
+          "id": "muscle-body-triceps-brachii",
+          "label": "Triceps brachii",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-triceps-brachii",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.22870399057865143,
+              1.046044185757637,
+              -0.08199844509363174
+            ],
+            "max": [
+              0.22871699929237366,
+              1.3152941763401031,
+              -0.028980646282434464
+            ]
+          },
+          "concept": "FMA:37688",
+          "sourceNodes": [
+            "FMA37695",
+            "FMA37696",
+            "FMA37697",
+            "FMA37698",
+            "FMA37699",
+            "FMA37700"
+          ],
+          "aliases": [
+            "triceps",
+            "tricep"
+          ],
+          "parentId": "muscle-body-region-upper-arm"
+        },
+        {
+          "id": "muscle-body-triceps-brachii-left",
+          "label": "Left triceps brachii",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-triceps-brachii-left",
+          "tissue": "muscle",
+          "laterality": "left",
+          "parentId": "muscle-body-triceps-brachii",
+          "aliases": [
+            "left triceps",
+            "left tricep"
+          ],
+          "derivedFrom": "muscle-body-triceps-brachii",
+          "bounds": {
+            "min": [
+              0.12772700190544128,
+              1.0462641566991806,
+              -0.0817994475364685
+            ],
+            "max": [
+              0.22871699929237366,
+              1.3152242302894592,
+              -0.028980646282434464
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-triceps-brachii-right",
+          "label": "Right triceps brachii",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-triceps-brachii-right",
+          "tissue": "muscle",
+          "laterality": "right",
+          "parentId": "muscle-body-triceps-brachii",
+          "aliases": [
+            "right triceps",
+            "right tricep"
+          ],
+          "derivedFrom": "muscle-body-triceps-brachii",
+          "bounds": {
+            "min": [
+              -0.22870399057865143,
+              1.046044185757637,
+              -0.08199844509363174
+            ],
+            "max": [
+              -0.12790299952030182,
+              1.3152941763401031,
+              -0.029044345021247864
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-anconeus",
+          "label": "Anconeus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-anconeus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.22935999929904938,
+              0.976202204823494,
+              -0.0588405467569828
+            ],
+            "max": [
+              0.22922199964523315,
+              1.0773242115974426,
+              -0.033713649958372116
+            ]
+          },
+          "concept": "FMA:37704",
+          "sourceNodes": [
+            "FMA37705",
+            "FMA37706"
+          ],
+          "parentId": "muscle-body-region-upper-arm"
+        },
+        {
+          "id": "muscle-body-region-forearm",
+          "label": "Forearm",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-forearm",
+          "bounds": {
+            "min": [
+              -0.319551020860672,
+              0.6822852045297623,
+              -0.05544854700565338
+            ],
+            "max": [
+              0.319551020860672,
+              1.1642142236232758,
+              0.08614465594291687
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-brachioradialis",
+          "label": "Brachioradialis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-brachioradialis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2803120017051697,
+              0.8265411886386573,
+              -0.04487334564328194
+            ],
+            "max": [
+              0.28045397996902466,
+              1.1642142236232758,
+              0.022123653441667557
+            ]
+          },
+          "concept": "FMA:38485",
+          "sourceNodes": [
+            "FMA38486",
+            "FMA38487"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-pronator-teres",
+          "label": "Pronator teres",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pronator-teres",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2573910057544708,
+              0.937087208032608,
+              -0.032911043614149094
+            ],
+            "max": [
+              0.25738799571990967,
+              1.0821142494678497,
+              0.0018258485943078995
+            ]
+          },
+          "concept": "FMA:38450",
+          "sourceNodes": [
+            "FMA38560",
+            "FMA38561",
+            "FMA38562",
+            "FMA38563"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-flexor-carpi-radialis",
+          "label": "Flexor carpi radialis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-carpi-radialis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2721009850502014,
+              0.7976531889289618,
+              -0.029425151646137238
+            ],
+            "max": [
+              0.2719709873199463,
+              1.0741841793060303,
+              0.03564764931797981
+            ]
+          },
+          "concept": "FMA:38459",
+          "sourceNodes": [
+            "FMA38460",
+            "FMA38461"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-palmaris-longus",
+          "label": "Palmaris longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-palmaris-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2895120084285736,
+              0.7497142255306244,
+              -0.02901275083422661
+            ],
+            "max": [
+              0.29020899534225464,
+              1.0704542100429535,
+              0.04898065701127052
+            ]
+          },
+          "concept": "FMA:38462",
+          "sourceNodes": [
+            "FMA38463",
+            "FMA38464"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-flexor-carpi-ulnaris",
+          "label": "Flexor carpi ulnaris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-carpi-ulnaris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.24644999206066132,
+              0.7980902008712292,
+              -0.053313449025154114
+            ],
+            "max": [
+              0.24639299511909485,
+              1.0650141537189484,
+              0.035805653780698776
+            ]
+          },
+          "concept": "FMA:38465",
+          "sourceNodes": [
+            "FMA38617",
+            "FMA38618",
+            "FMA38619",
+            "FMA38620"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-flexor-digitorum-superficialis",
+          "label": "Flexor digitorum superficialis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-digitorum-superficialis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.30549299716949463,
+              0.6928121894598007,
+              -0.03313254937529564
+            ],
+            "max": [
+              0.30586400628089905,
+              1.069664180278778,
+              0.06724565476179123
+            ]
+          },
+          "concept": "FMA:38469",
+          "sourceNodes": [
+            "FMA38638",
+            "FMA38639",
+            "FMA38640",
+            "FMA38641"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-flexor-digitorum-profundus",
+          "label": "Flexor digitorum profundus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-digitorum-profundus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.3065430223941803,
+              0.6822852045297623,
+              -0.03217795118689537
+            ],
+            "max": [
+              0.30669498443603516,
+              1.035564199090004,
+              0.08614465594291687
+            ]
+          },
+          "concept": "FMA:38478",
+          "sourceNodes": [
+            "FMA38479",
+            "FMA38480"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-flexor-pollicis-longus",
+          "label": "Flexor pollicis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-pollicis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.3138029873371124,
+              0.7522402256727219,
+              -0.013046450912952423
+            ],
+            "max": [
+              0.31298601627349854,
+              0.9826682060956955,
+              0.06512865424156189
+            ]
+          },
+          "concept": "FMA:38481",
+          "sourceNodes": [
+            "FMA38482",
+            "FMA38484"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-pronator-quadratus",
+          "label": "Pronator quadratus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pronator-quadratus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.27208203077316284,
+              0.836839223280549,
+              0.001541050965897739
+            ],
+            "max": [
+              0.27177000045776367,
+              0.8873771876096725,
+              0.025583652779459953
+            ]
+          },
+          "concept": "FMA:38453",
+          "sourceNodes": [
+            "FMA38454",
+            "FMA38455"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-supinator",
+          "label": "Supinator",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-supinator",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2538689970970154,
+              0.9492831975221634,
+              -0.044647447764873505
+            ],
+            "max": [
+              0.2539199888706207,
+              1.0729942470788956,
+              -0.010226046666502953
+            ]
+          },
+          "concept": "FMA:38512",
+          "sourceNodes": [
+            "FMA38513",
+            "FMA38514"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-carpi-radialis-longus",
+          "label": "Extensor carpi radialis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-carpi-radialis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2777000069618225,
+              0.7957311905920506,
+              -0.04736964777112007
+            ],
+            "max": [
+              0.2777639925479889,
+              1.1182741522789001,
+              0.02026665210723877
+            ]
+          },
+          "concept": "FMA:38494",
+          "sourceNodes": [
+            "FMA38495",
+            "FMA38496"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-carpi-radialis-brevis",
+          "label": "Extensor carpi radialis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-carpi-radialis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.27272897958755493,
+              0.7927731834352016,
+              -0.05039975047111511
+            ],
+            "max": [
+              0.2725279927253723,
+              1.0953741371631622,
+              0.014984654262661934
+            ]
+          },
+          "concept": "FMA:38497",
+          "sourceNodes": [
+            "FMA38498",
+            "FMA38499"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-digitorum",
+          "label": "Extensor digitorum",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-digitorum",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.3048889935016632,
+              0.6947241723537445,
+              -0.05544854700565338
+            ],
+            "max": [
+              0.30487000942230225,
+              1.0766842067241669,
+              0.06150266155600548
+            ]
+          },
+          "concept": "FMA:38500",
+          "sourceNodes": [
+            "FMA38501",
+            "FMA38502"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-digiti-minimi",
+          "label": "Extensor digiti minimi",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-digiti-minimi",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.24299700558185577,
+              0.741263173520565,
+              -0.04696414992213249
+            ],
+            "max": [
+              0.2432350069284439,
+              1.0659141689538956,
+              0.04258665814995766
+            ]
+          },
+          "concept": "FMA:38503",
+          "sourceNodes": [
+            "FMA38504",
+            "FMA38505"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-carpi-ulnaris",
+          "label": "Extensor carpi ulnaris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-carpi-ulnaris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.23741701245307922,
+              0.7880972176790237,
+              -0.05099314823746681
+            ],
+            "max": [
+              0.23721198737621307,
+              1.0756341516971588,
+              0.026260655373334885
+            ]
+          },
+          "concept": "FMA:38506",
+          "sourceNodes": [
+            "BP44",
+            "BP45",
+            "BP46",
+            "BP47"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-abductor-pollicis-longus",
+          "label": "Abductor pollicis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-abductor-pollicis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.28911900520324707,
+              0.8053141981363297,
+              -0.030683748424053192
+            ],
+            "max": [
+              0.28941699862480164,
+              0.9872772097587585,
+              0.030311649665236473
+            ]
+          },
+          "concept": "FMA:38515",
+          "sourceNodes": [
+            "FMA38516",
+            "FMA38517"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-pollicis-brevis",
+          "label": "Extensor pollicis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-pollicis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.31125301122665405,
+              0.7754581794142723,
+              -0.009677844122052193
+            ],
+            "max": [
+              0.311288982629776,
+              0.9108552113175392,
+              0.04694165661931038
+            ]
+          },
+          "concept": "FMA:38518",
+          "sourceNodes": [
+            "FMA38519",
+            "FMA38520"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-pollicis-longus",
+          "label": "Extensor pollicis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-pollicis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.319551020860672,
+              0.7496682032942772,
+              -0.024798648431897163
+            ],
+            "max": [
+              0.319551020860672,
+              0.9518201798200607,
+              0.06249965354800224
+            ]
+          },
+          "concept": "FMA:38521",
+          "sourceNodes": [
+            "FMA38522",
+            "FMA38523"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-extensor-indicis",
+          "label": "Extensor indicis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-indicis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.30738499760627747,
+              0.6854011714458466,
+              -0.005254847463220358
+            ],
+            "max": [
+              0.30734699964523315,
+              0.8849182017147541,
+              0.07293765991926193
+            ]
+          },
+          "concept": "FMA:38524",
+          "sourceNodes": [
+            "FMA38525",
+            "FMA38526"
+          ],
+          "parentId": "muscle-body-region-forearm"
+        },
+        {
+          "id": "muscle-body-region-hand",
+          "label": "Hand",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-hand",
+          "bounds": {
+            "min": [
+              -0.3058580160140991,
+              0.7017551809549332,
+              0.018435651436448097
+            ],
+            "max": [
+              0.30580300092697144,
+              0.8249312033876777,
+              0.05685565620660782
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-abductor-pollicis-brevis",
+          "label": "Abductor pollicis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-abductor-pollicis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.3026290237903595,
+              0.7865302041172981,
+              0.022190656512975693
+            ],
+            "max": [
+              0.3026779890060425,
+              0.8249312033876777,
+              0.05202965438365936
+            ]
+          },
+          "concept": "FMA:37373",
+          "sourceNodes": [
+            "FMA37386",
+            "FMA37387"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-flexor-pollicis-brevis",
+          "label": "Flexor pollicis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-pollicis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.30188998579978943,
+              0.7833082191646099,
+              0.025037655606865883
+            ],
+            "max": [
+              0.30207499861717224,
+              0.8135092062875628,
+              0.05352265015244484
+            ]
+          },
+          "concept": "FMA:37378",
+          "sourceNodes": [
+            "FMA46110",
+            "FMA46111",
+            "FMA65198",
+            "FMA65199"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-opponens-pollicis",
+          "label": "Opponens pollicis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-opponens-pollicis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.3058580160140991,
+              0.7905911765992641,
+              0.029894649982452393
+            ],
+            "max": [
+              0.30580300092697144,
+              0.8227341818856075,
+              0.04849165678024292
+            ]
+          },
+          "concept": "FMA:37379",
+          "sourceNodes": [
+            "FMA37390",
+            "FMA37391"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-adductor-pollicis",
+          "label": "Adductor pollicis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-adductor-pollicis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.30000001192092896,
+              0.7552332058548927,
+              0.02244964987039566
+            ],
+            "max": [
+              0.29992201924324036,
+              0.8064592182636261,
+              0.046412646770477295
+            ]
+          },
+          "concept": "FMA:37380",
+          "sourceNodes": [
+            "FMA46121",
+            "FMA46122",
+            "FMA46123",
+            "FMA46124"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-abductor-digiti-minimi-hand",
+          "label": "Abductor digiti minimi (hand)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-abductor-digiti-minimi-hand",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.23817899823188782,
+              0.7466002106666565,
+              0.029939647763967514
+            ],
+            "max": [
+              0.2381799966096878,
+              0.8107731835916638,
+              0.048534657806158066
+            ]
+          },
+          "concept": "FMA:37382",
+          "sourceNodes": [
+            "FMA37396",
+            "FMA37397"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-flexor-digiti-minimi-brevis-hand",
+          "label": "Flexor digiti minimi brevis (hand)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-digiti-minimi-brevis-hand",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.24398699402809143,
+              0.7491182163357735,
+              0.02999965474009514
+            ],
+            "max": [
+              0.2439749836921692,
+              0.8087581684812903,
+              0.04763064906001091
+            ]
+          },
+          "concept": "FMA:37383",
+          "sourceNodes": [
+            "FMA37398",
+            "FMA37399"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-opponens-digiti-minimi-hand",
+          "label": "Opponens digiti minimi (hand)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-opponens-digiti-minimi-hand",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.24536700546741486,
+              0.7610911764204502,
+              0.02692364901304245
+            ],
+            "max": [
+              0.24535898864269257,
+              0.8071962185204029,
+              0.041802648454904556
+            ]
+          },
+          "concept": "FMA:37384",
+          "sourceNodes": [
+            "FMA37400",
+            "FMA37401"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-lumbricals-hand",
+          "label": "Lumbricals (hand)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-lumbricals-hand",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.29693901538848877,
+              0.7017551809549332,
+              0.02618265338242054
+            ],
+            "max": [
+              0.29718899726867676,
+              0.7915681675076485,
+              0.05685565620660782
+            ]
+          },
+          "sourceNodes": [
+            "FMA42398",
+            "FMA42399"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-palmar-interossei",
+          "label": "Palmar interossei",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-palmar-interossei",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.28146299719810486,
+              0.7325142100453377,
+              0.02401765063405037
+            ],
+            "max": [
+              0.28140997886657715,
+              0.7836851701140404,
+              0.04570164903998375
+            ]
+          },
+          "sourceNodes": [
+            "FMA42402",
+            "FMA42403"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-dorsal-interossei-hand",
+          "label": "Dorsal interossei (hand)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-dorsal-interossei-hand",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.2971469759941101,
+              0.7334122210741043,
+              0.018435651436448097
+            ],
+            "max": [
+              0.2971389889717102,
+              0.8022701926529408,
+              0.044241659343242645
+            ]
+          },
+          "sourceNodes": [
+            "FMA42404",
+            "FMA42405"
+          ],
+          "parentId": "muscle-body-region-hand"
+        },
+        {
+          "id": "muscle-body-region-hip",
+          "label": "Hip",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-hip",
+          "bounds": {
+            "min": [
+              -0.14724400639533997,
+              0.6803071796894073,
+              -0.10755234956741333
+            ],
+            "max": [
+              0.147257998585701,
+              1.1120541989803314,
+              0.04810065031051636
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-iliacus",
+          "label": "Iliacus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-iliacus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11489400267601013,
+              0.7413071766495705,
+              -0.03531474620103836
+            ],
+            "max": [
+              0.11471699178218842,
+              0.9652551710605621,
+              0.04810065031051636
+            ]
+          },
+          "concept": "FMA:22310",
+          "sourceNodes": [
+            "FMA22322",
+            "FMA22323"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-psoas-major",
+          "label": "Psoas major",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-psoas-major",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10410300642251968,
+              0.7443212196230888,
+              -0.03877764940261841
+            ],
+            "max": [
+              0.10442499816417694,
+              1.1120541989803314,
+              0.036723650991916656
+            ]
+          },
+          "concept": "FMA:18060",
+          "sourceNodes": [
+            "FMA22342",
+            "FMA22343"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-gluteus-maximus",
+          "label": "Gluteus maximus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gluteus-maximus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.14119000732898712,
+              0.6803071796894073,
+              -0.10755234956741333
+            ],
+            "max": [
+              0.14117899537086487,
+              0.9414171651005745,
+              -0.013644244521856308
+            ]
+          },
+          "concept": "FMA:22314",
+          "sourceNodes": [
+            "FMA22328",
+            "FMA22329"
+          ],
+          "aliases": [
+            "glutes"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-gluteus-medius",
+          "label": "Gluteus medius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gluteus-medius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.14488600194454193,
+              0.7961342055350542,
+              -0.06660294532775879
+            ],
+            "max": [
+              0.14480699598789215,
+              0.9587341845035553,
+              0.0219726525247097
+            ]
+          },
+          "concept": "FMA:22315",
+          "sourceNodes": [
+            "FMA22330",
+            "FMA22331"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-gluteus-minimus",
+          "label": "Gluteus minimus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gluteus-minimus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.14507000148296356,
+              0.8006342072039843,
+              -0.03735264763236046
+            ],
+            "max": [
+              0.14550799131393433,
+              0.9306171759963036,
+              0.02133765071630478
+            ]
+          },
+          "concept": "FMA:22317",
+          "sourceNodes": [
+            "FMA22332",
+            "FMA22333"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-tensor-fasciae-latae",
+          "label": "Tensor fasciae latae",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-tensor-fasciae-latae",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.14724400639533997,
+              0.7709341943264008,
+              0.013310650363564491
+            ],
+            "max": [
+              0.147257998585701,
+              0.9272341802716255,
+              0.047194644808769226
+            ]
+          },
+          "concept": "FMA:22423",
+          "sourceNodes": [
+            "FMA22425",
+            "FMA22426"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-piriformis",
+          "label": "Piriformis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-piriformis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1294189989566803,
+              0.8222441916586831,
+              -0.07081335037946701
+            ],
+            "max": [
+              0.1288139969110489,
+              0.8830981962382793,
+              -0.013657450675964355
+            ]
+          },
+          "concept": "FMA:19082",
+          "sourceNodes": [
+            "FMA22340",
+            "FMA22341"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-gemellus-superior",
+          "label": "Gemellus superior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gemellus-superior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12247099727392197,
+              0.8145001735538244,
+              -0.051363348960876465
+            ],
+            "max": [
+              0.12216099351644516,
+              0.8408112078905106,
+              -0.007199747953563929
+            ]
+          },
+          "concept": "FMA:22318",
+          "sourceNodes": [
+            "FMA22334",
+            "FMA22335"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-obturator-internus",
+          "label": "Obturator internus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-obturator-internus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11491100490093231,
+              0.7858342193067074,
+              -0.05515824630856514
+            ],
+            "max": [
+              0.11488599330186844,
+              0.8437231946736574,
+              0.023866649717092514
+            ]
+          },
+          "concept": "FMA:22298",
+          "sourceNodes": [
+            "FMA22324",
+            "FMA22325"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-gemellus-inferior",
+          "label": "Gemellus inferior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gemellus-inferior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12279299646615982,
+              0.7967501729726791,
+              -0.06046024709939957
+            ],
+            "max": [
+              0.12272999435663223,
+              0.8192642112262547,
+              -0.00815774779766798
+            ]
+          },
+          "concept": "FMA:22320",
+          "sourceNodes": [
+            "FMA22336",
+            "FMA22337"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-quadratus-femoris",
+          "label": "Quadratus femoris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-quadratus-femoris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11832199990749359,
+              0.7610671892762184,
+              -0.037645746022462845
+            ],
+            "max": [
+              0.11757300049066544,
+              0.8053231704980135,
+              -0.022252650931477547
+            ]
+          },
+          "concept": "FMA:22321",
+          "sourceNodes": [
+            "FMA22338",
+            "FMA22339"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-obturator-externus",
+          "label": "Obturator externus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-obturator-externus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11949600279331207,
+              0.7828892096877098,
+              -0.029858645051717758
+            ],
+            "max": [
+              0.11921299993991852,
+              0.8126442162320018,
+              0.026350650936365128
+            ]
+          },
+          "concept": "FMA:22299",
+          "sourceNodes": [
+            "FMA22326",
+            "FMA22327"
+          ],
+          "parentId": "muscle-body-region-hip"
+        },
+        {
+          "id": "muscle-body-region-thigh",
+          "label": "Thigh",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-thigh",
+          "bounds": {
+            "min": [
+              -0.15375199913978577,
+              0.32760220766067505,
+              -0.07326504588127136
+            ],
+            "max": [
+              0.15364299714565277,
+              0.9111931696534157,
+              0.059190649539232254
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-sartorius",
+          "label": "Sartorius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-sartorius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12028300762176514,
+              0.331877201795578,
+              -0.03036555089056492
+            ],
+            "max": [
+              0.12029599398374557,
+              0.9111931696534157,
+              0.05641365423798561
+            ]
+          },
+          "concept": "FMA:22353",
+          "sourceNodes": [
+            "FMA22354",
+            "FMA22355"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-rectus-femoris",
+          "label": "Rectus femoris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-rectus-femoris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1435220092535019,
+              0.35201919078826904,
+              -0.00775524415075779
+            ],
+            "max": [
+              0.14354300498962402,
+              0.8799252212047577,
+              0.059190649539232254
+            ]
+          },
+          "concept": "FMA:22430",
+          "sourceNodes": [
+            "FMA38928",
+            "FMA38929"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-vastus-lateralis",
+          "label": "Vastus lateralis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-vastus-lateralis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.15375199913978577,
+              0.36479517817497253,
+              -0.033732447773218155
+            ],
+            "max": [
+              0.15364299714565277,
+              0.8074122220277786,
+              0.04300064593553543
+            ]
+          },
+          "concept": "FMA:22431",
+          "sourceNodes": [
+            "FMA38930",
+            "FMA38931"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-vastus-medialis",
+          "label": "Vastus medialis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-vastus-medialis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10146500170230865,
+              0.3661491870880127,
+              -0.018013644963502884
+            ],
+            "max": [
+              0.10190999507904053,
+              0.7602341845631599,
+              0.0482916459441185
+            ]
+          },
+          "concept": "FMA:22432",
+          "sourceNodes": [
+            "FMA38932",
+            "FMA38933"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-vastus-intermedius",
+          "label": "Vastus intermedius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-vastus-intermedius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1285330057144165,
+              0.379434198141098,
+              -0.008505549281835556
+            ],
+            "max": [
+              0.12853699922561646,
+              0.7743992209434509,
+              0.037830647081136703
+            ]
+          },
+          "concept": "FMA:22433",
+          "sourceNodes": [
+            "FMA38934",
+            "FMA38935"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-pectineus",
+          "label": "Pectineus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-pectineus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0955498069524765,
+              0.7035341709852219,
+              -0.0035085477866232395
+            ],
+            "max": [
+              0.09533879905939102,
+              0.8304341943003237,
+              0.055123645812273026
+            ]
+          },
+          "concept": "FMA:22440",
+          "sourceNodes": [
+            "FMA22450",
+            "FMA22451"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-adductor-longus",
+          "label": "Adductor longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-adductor-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.09177930653095245,
+              0.5517341792583466,
+              -0.0058124493807554245
+            ],
+            "max": [
+              0.09169419854879379,
+              0.8076342064887285,
+              0.051789648830890656
+            ]
+          },
+          "concept": "FMA:22441",
+          "sourceNodes": [
+            "FMA22456",
+            "FMA22457"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-adductor-brevis",
+          "label": "Adductor brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-adductor-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.09541170299053192,
+              0.6376132071018219,
+              -0.007557848934084177
+            ],
+            "max": [
+              0.09537829458713531,
+              0.8080341694876552,
+              0.03861764818429947
+            ]
+          },
+          "concept": "FMA:22442",
+          "sourceNodes": [
+            "FMA22452",
+            "FMA22454"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-adductor-magnus",
+          "label": "Adductor magnus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-adductor-magnus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.106672003865242,
+              0.4415341913700104,
+              -0.03363864868879318
+            ],
+            "max": [
+              0.10666800290346146,
+              0.787734180688858,
+              0.01711764931678772
+            ]
+          },
+          "concept": "FMA:22443",
+          "sourceNodes": [
+            "FMA22459",
+            "FMA22460"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-adductor-minimus",
+          "label": "Adductor minimus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-adductor-minimus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0952250063419342,
+              0.6953901946544647,
+              -0.012365145608782768
+            ],
+            "max": [
+              0.09545250236988068,
+              0.7964341938495636,
+              0.027455655857920647
+            ]
+          },
+          "concept": "FMA:43885",
+          "sourceNodes": [
+            "FMA43886",
+            "FMA43887"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-gracilis",
+          "label": "Gracilis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gracilis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.06037880480289459,
+              0.32760220766067505,
+              -0.045750949531793594
+            ],
+            "max": [
+              0.06012119725346565,
+              0.8035632222890854,
+              0.041954655200242996
+            ]
+          },
+          "concept": "FMA:43882",
+          "sourceNodes": [
+            "FMA43883",
+            "FMA43884"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-biceps-femoris",
+          "label": "Biceps femoris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-biceps-femoris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.1241770014166832,
+              0.37492817640304565,
+              -0.07326504588127136
+            ],
+            "max": [
+              0.12386199831962585,
+              0.7869031876325607,
+              -0.01323624700307846
+            ]
+          },
+          "concept": "FMA:22356",
+          "sourceNodes": [
+            "FMA45888",
+            "FMA45889",
+            "FMA45891",
+            "FMA45892"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-semitendinosus",
+          "label": "Semitendinosus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-semitendinosus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.06648370623588562,
+              0.3341992199420929,
+              -0.07227864861488342
+            ],
+            "max": [
+              0.06643999367952347,
+              0.7790242210030556,
+              -0.016077250242233276
+            ]
+          },
+          "concept": "FMA:22357",
+          "sourceNodes": [
+            "FMA22358",
+            "FMA22359"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-semimembranosus",
+          "label": "Semimembranosus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-semimembranosus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.07593050599098206,
+              0.36666619777679443,
+              -0.06604594737291336
+            ],
+            "max": [
+              0.07622669637203217,
+              0.7696331702172756,
+              -0.012829646468162537
+            ]
+          },
+          "concept": "FMA:22438",
+          "sourceNodes": [
+            "FMA22448",
+            "FMA22449"
+          ],
+          "parentId": "muscle-body-region-thigh"
+        },
+        {
+          "id": "muscle-body-region-lower-leg",
+          "label": "Lower leg",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-lower-leg",
+          "bounds": {
+            "min": [
+              -0.139382004737854,
+              0.0008118152618408203,
+              -0.1021873876452446
+            ],
+            "max": [
+              0.13879399001598358,
+              0.48727717995643616,
+              0.12510564923286438
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-tibialis-anterior",
+          "label": "Tibialis anterior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-tibialis-anterior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11364400386810303,
+              0.03486788272857666,
+              -0.03283504769206047
+            ],
+            "max": [
+              0.1135530024766922,
+              0.3904561996459961,
+              0.0343906432390213
+            ]
+          },
+          "concept": "FMA:22532",
+          "sourceNodes": [
+            "FMA22544",
+            "FMA22545"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-extensor-hallucis-longus",
+          "label": "Extensor hallucis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-hallucis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10785600543022156,
+              0.016506075859069824,
+              -0.03927874565124512
+            ],
+            "max": [
+              0.10805099457502365,
+              0.2877662181854248,
+              0.09786365181207657
+            ]
+          },
+          "concept": "FMA:22533",
+          "sourceNodes": [
+            "FMA22546",
+            "FMA22547"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-extensor-digitorum-longus",
+          "label": "Extensor digitorum longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-digitorum-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.139382004737854,
+              0.005209803581237793,
+              -0.042818646878004074
+            ],
+            "max": [
+              0.13879399001598358,
+              0.39827919006347656,
+              0.12322865426540375
+            ]
+          },
+          "concept": "FMA:22534",
+          "sourceNodes": [
+            "FMA22548",
+            "FMA22549"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-fibularis-tertius",
+          "label": "Fibularis tertius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-fibularis-tertius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11421900242567062,
+              0.02485448122024536,
+              -0.03938344866037369
+            ],
+            "max": [
+              0.1142129972577095,
+              0.143524169921875,
+              0.014021649025380611
+            ]
+          },
+          "concept": "FMA:22538",
+          "sourceNodes": [
+            "FMA22550",
+            "FMA22551"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-fibularis-longus",
+          "label": "Fibularis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-fibularis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13046599924564362,
+              0.02114427089691162,
+              -0.060805246233940125
+            ],
+            "max": [
+              0.13074898719787598,
+              0.3879401981830597,
+              0.025919651612639427
+            ]
+          },
+          "concept": "FMA:22539",
+          "sourceNodes": [
+            "FMA22552",
+            "FMA22553"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-fibularis-brevis",
+          "label": "Fibularis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-fibularis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11550300568342209,
+              0.01822108030319214,
+              -0.062476746737957
+            ],
+            "max": [
+              0.11560199409723282,
+              0.2782232165336609,
+              -0.009671145118772984
+            ]
+          },
+          "concept": "FMA:22540",
+          "sourceNodes": [
+            "FMA22554",
+            "FMA22555"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-gastrocnemius",
+          "label": "Gastrocnemius",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-gastrocnemius",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13006500899791718,
+              0.19334721565246582,
+              -0.1021873876452446
+            ],
+            "max": [
+              0.1302570104598999,
+              0.48225218057632446,
+              -0.017054850235581398
+            ]
+          },
+          "concept": "FMA:22541",
+          "sourceNodes": [
+            "FMA45957",
+            "FMA45958",
+            "FMA45960",
+            "FMA45961"
+          ],
+          "aliases": [
+            "calf muscle"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-soleus",
+          "label": "Soleus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-soleus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12457800656557083,
+              0.12274318933486938,
+              -0.07553324848413467
+            ],
+            "max": [
+              0.12460900098085403,
+              0.3894681930541992,
+              -0.022148150950670242
+            ]
+          },
+          "concept": "FMA:22542",
+          "sourceNodes": [
+            "FMA22558",
+            "FMA22559"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-plantaris",
+          "label": "Plantaris",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-plantaris",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10124900192022324,
+              0.020563602447509766,
+              -0.08141684532165527
+            ],
+            "max": [
+              0.10116199404001236,
+              0.48727717995643616,
+              -0.004685747902840376
+            ]
+          },
+          "concept": "FMA:22543",
+          "sourceNodes": [
+            "FMA22560",
+            "FMA22561"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-calcaneal-tendon",
+          "label": "Calcaneal (Achilles) tendon",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-calcaneal-tendon",
+          "tissue": "tendon",
+          "bounds": {
+            "min": [
+              -0.11001000553369522,
+              0.01779097318649292,
+              -0.08767877519130707
+            ],
+            "max": [
+              0.11160499602556229,
+              0.23057317733764648,
+              -0.06264014542102814
+            ]
+          },
+          "concept": "FMA:51061",
+          "sourceNodes": [
+            "FMA258847",
+            "FMA264844"
+          ],
+          "aliases": [
+            "Achilles tendon"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-calcaneal-tendon-left",
+          "label": "Left Achilles tendon",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-calcaneal-tendon-left",
+          "tissue": "tendon",
+          "laterality": "left",
+          "parentId": "muscle-body-calcaneal-tendon",
+          "aliases": [
+            "left Achilles tendon"
+          ],
+          "derivedFrom": "muscle-body-calcaneal-tendon",
+          "bounds": {
+            "min": [
+              0.05083189904689789,
+              0.017816901206970215,
+              -0.08763867616653442
+            ],
+            "max": [
+              0.11160499602556229,
+              0.23057317733764648,
+              -0.06275354325771332
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-calcaneal-tendon-right",
+          "label": "Right Achilles tendon",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-calcaneal-tendon-right",
+          "tissue": "tendon",
+          "laterality": "right",
+          "parentId": "muscle-body-calcaneal-tendon",
+          "aliases": [
+            "right Achilles tendon"
+          ],
+          "derivedFrom": "muscle-body-calcaneal-tendon",
+          "bounds": {
+            "min": [
+              -0.11001000553369522,
+              0.01779097318649292,
+              -0.08767877519130707
+            ],
+            "max": [
+              -0.05051040276885033,
+              0.22854620218276978,
+              -0.06264014542102814
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-popliteus",
+          "label": "Popliteus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-popliteus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11312499642372131,
+              0.3232632279396057,
+              -0.059646546840667725
+            ],
+            "max": [
+              0.11333899945020676,
+              0.44343820214271545,
+              -0.02468394674360752
+            ]
+          },
+          "concept": "FMA:22590",
+          "sourceNodes": [
+            "FMA22591",
+            "FMA22592"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-flexor-digitorum-longus",
+          "label": "Flexor digitorum longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-digitorum-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13838501274585724,
+              0.0008118152618408203,
+              -0.06175274774432182
+            ],
+            "max": [
+              0.13845199346542358,
+              0.33323419094085693,
+              0.12510564923286438
+            ]
+          },
+          "concept": "FMA:51071",
+          "sourceNodes": [
+            "FMA65016",
+            "FMA65017"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-flexor-hallucis-longus",
+          "label": "Flexor hallucis longus",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-hallucis-longus",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.11094800382852554,
+              0.0018129944801330566,
+              -0.06424904614686966
+            ],
+            "max": [
+              0.11110799759626389,
+              0.3087112307548523,
+              0.11459865421056747
+            ]
+          },
+          "concept": "FMA:22593",
+          "sourceNodes": [
+            "FMA65014",
+            "FMA65015"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-tibialis-posterior",
+          "label": "Tibialis posterior",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-tibialis-posterior",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.10442600399255753,
+              0.031015098094940186,
+              -0.054708048701286316
+            ],
+            "max": [
+              0.10442999750375748,
+              0.3634442090988159,
+              0.023215649649500847
+            ]
+          },
+          "concept": "FMA:51099",
+          "sourceNodes": [
+            "FMA65018",
+            "FMA65019"
+          ],
+          "parentId": "muscle-body-region-lower-leg"
+        },
+        {
+          "id": "muscle-body-region-foot",
+          "label": "Foot",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-region-foot",
+          "bounds": {
+            "min": [
+              -0.13847200572490692,
+              0,
+              -0.06545525044202805
+            ],
+            "max": [
+              0.1387699991464615,
+              0.06585979461669922,
+              0.11671065539121628
+            ]
+          }
+        },
+        {
+          "id": "muscle-body-extensor-digitorum-brevis",
+          "label": "Extensor digitorum brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-digitorum-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12910200655460358,
+              0.008007645606994629,
+              -0.03466144949197769
+            ],
+            "max": [
+              0.1290930062532425,
+              0.0647934079170227,
+              0.11443065106868744
+            ]
+          },
+          "concept": "FMA:51140",
+          "sourceNodes": [
+            "FMA51142",
+            "FMA51143"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-extensor-hallucis-brevis",
+          "label": "Extensor hallucis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-extensor-hallucis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0977725014090538,
+              0.019591093063354492,
+              -0.02766205184161663
+            ],
+            "max": [
+              0.098049096763134,
+              0.06585979461669922,
+              0.08997264504432678
+            ]
+          },
+          "concept": "FMA:51141",
+          "sourceNodes": [
+            "FMA51144",
+            "FMA51145"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-abductor-hallucis",
+          "label": "Abductor hallucis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-abductor-hallucis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.0723709985613823,
+              0.007275819778442383,
+              -0.057670947164297104
+            ],
+            "max": [
+              0.07274559885263443,
+              0.033210813999176025,
+              0.08247064799070358
+            ]
+          },
+          "concept": "FMA:37448",
+          "sourceNodes": [
+            "FMA37459",
+            "FMA37460"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-flexor-digitorum-brevis",
+          "label": "Flexor digitorum brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-digitorum-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13847200572490692,
+              0,
+              -0.06545525044202805
+            ],
+            "max": [
+              0.1387699991464615,
+              0.01921302080154419,
+              0.11671065539121628
+            ]
+          },
+          "concept": "FMA:37450",
+          "sourceNodes": [
+            "FMA37461",
+            "FMA37462"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-abductor-digiti-minimi-foot",
+          "label": "Abductor digiti minimi (foot)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-abductor-digiti-minimi-foot",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13474999368190765,
+              0.0030475854873657227,
+              -0.06537924706935883
+            ],
+            "max": [
+              0.13448700308799744,
+              0.01905369758605957,
+              0.05785765498876572
+            ]
+          },
+          "concept": "FMA:37451",
+          "sourceNodes": [
+            "FMA37463",
+            "FMA37464"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-quadratus-plantae",
+          "label": "Quadratus plantae",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-quadratus-plantae",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.09848520159721375,
+              0.010004222393035889,
+              -0.05886504799127579
+            ],
+            "max": [
+              0.0984547957777977,
+              0.026462197303771973,
+              0.01489065308123827
+            ]
+          },
+          "concept": "FMA:37452",
+          "sourceNodes": [
+            "FMA37465",
+            "FMA37466"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-lumbricals-foot",
+          "label": "Lumbricals (foot)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-lumbricals-foot",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12437800318002701,
+              0.0046991705894470215,
+              -0.0041890437714755535
+            ],
+            "max": [
+              0.124269999563694,
+              0.02527308464050293,
+              0.08648966252803802
+            ]
+          },
+          "sourceNodes": [
+            "FMA37717",
+            "FMA37718",
+            "FMA37719",
+            "FMA37720",
+            "FMA37483",
+            "FMA37484",
+            "FMA37485",
+            "FMA37486"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-flexor-hallucis-brevis",
+          "label": "Flexor hallucis brevis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-hallucis-brevis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.07805609703063965,
+              0.0016379356384277344,
+              0.004818654153496027
+            ],
+            "max": [
+              0.07826179265975952,
+              0.04198688268661499,
+              0.08541864156723022
+            ]
+          },
+          "concept": "FMA:37449",
+          "sourceNodes": [
+            "FMA45971",
+            "FMA45972",
+            "FMA45973",
+            "FMA45974"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-adductor-hallucis",
+          "label": "Adductor hallucis",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-adductor-hallucis",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12070400267839432,
+              0.006913900375366211,
+              0.0020255555864423513
+            ],
+            "max": [
+              0.12044200301170349,
+              0.03607308864593506,
+              0.07131865620613098
+            ]
+          },
+          "concept": "FMA:37454",
+          "sourceNodes": [
+            "FMA46018",
+            "FMA46019",
+            "FMA46020",
+            "FMA46021"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-flexor-digiti-minimi-brevis-foot",
+          "label": "Flexor digiti minimi brevis (foot)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-flexor-digiti-minimi-brevis-foot",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13368800282478333,
+              0.0016570091247558594,
+              -0.004792544525116682
+            ],
+            "max": [
+              0.13390900194644928,
+              0.019575893878936768,
+              0.06589064747095108
+            ]
+          },
+          "concept": "FMA:37455",
+          "sourceNodes": [
+            "FMA37471",
+            "FMA37472"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-opponens-digiti-minimi-foot",
+          "label": "Opponens digiti minimi (foot)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-opponens-digiti-minimi-foot",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12414200603961945,
+              0.008276581764221191,
+              -0.003497645491734147
+            ],
+            "max": [
+              0.12412499636411667,
+              0.019478678703308105,
+              0.038399647921323776
+            ]
+          },
+          "concept": "FMA:86033",
+          "sourceNodes": [
+            "FMA86034",
+            "FMA86035"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-plantar-interossei",
+          "label": "Plantar interossei",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-plantar-interossei",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.13217400014400482,
+              0.008247971534729004,
+              0.01279465202242136
+            ],
+            "max": [
+              0.13201598823070526,
+              0.03368300199508667,
+              0.08237564563751221
+            ]
+          },
+          "sourceNodes": [
+            "FMA37741",
+            "FMA37742",
+            "FMA37743",
+            "FMA37744",
+            "FMA37745",
+            "FMA37746"
+          ],
+          "parentId": "muscle-body-region-foot"
+        },
+        {
+          "id": "muscle-body-dorsal-interossei-foot",
+          "label": "Dorsal interossei (foot)",
+          "layer": "muscle-body",
+          "nodeName": "muscle-body-dorsal-interossei-foot",
+          "tissue": "muscle",
+          "bounds": {
+            "min": [
+              -0.12332700192928314,
+              0.010413169860839844,
+              0.01733265444636345
+            ],
+            "max": [
+              0.12318399548530579,
+              0.04588562250137329,
+              0.0869966447353363
+            ]
+          },
+          "sourceNodes": [
+            "FMA74140",
+            "FMA74141"
+          ],
+          "parentId": "muscle-body-region-foot"
+        }
+      ]
+    }
+  }
+}

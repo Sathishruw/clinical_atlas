@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "HuBMAP Human Reference Atlas 3D Reference Object Library",
+    "release": "HRA v2.5 · United v1.10",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://humanatlas.io/3d-reference-library",
+    "noticeUrl": "/anatomy/NOTICE.txt",
+    "coordinateSystem": {
+      "unit": "meter",
+      "up": "+Y",
+      "anterior": "+Z",
+      "anatomicalLeft": "+X",
+      "origin": "floor"
+    },
+    "inputs": {
+      "male": {
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-male/v1.10/assets/3d-vh-m-united.glb",
+        "sha256": "fae3ac193835e9e24cd13a0d0f11e6788183b290b0691b9b83ec81d907d94581",
+        "file": "male.glb"
+      },
+      "female": {
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+        "sha256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422",
+        "file": "female.glb"
+      },
+      "crosswalk": {
+        "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/asct-b-3d-models-crosswalk/v1.10/assets/asct-b-3d-models-crosswalk.csv",
+        "sha256": "54622d7ba5c8df15d8655c2af5ad6ebece45b74f61d894167e6fd9db9e66be06",
+        "file": "crosswalk.csv"
+      }
+    },
+    "note": "Named regions are open subsets of the Clinical atlas skin surface in its existing pose. The shoulder, wrist, knee, and ankle boundaries are approximate anatomical landmarks.",
+    "packagedSkin": {
+      "male": {
+        "url": "/anatomy/male-surface.glb",
+        "bytes": 245568,
+        "sha256": "1cae71d8ab06813bed568655e2502b665a948f82cec8878d5405335a5e691f9a",
+        "meshCount": 1,
+        "triangles": 34000
+      },
+      "female": {
+        "url": "/anatomy/female-surface.glb",
+        "bytes": 247372,
+        "sha256": "aa3947d5f9486a0edd434ce3f9403145c854954976f8e65bf3df6be8d367328c",
+        "meshCount": 1,
+        "triangles": 34000
+      }
+    }
+  },
+  "models": {
+    "male": {
+      "label": "Male reference",
+      "layers": {
+        "clinical-limbs": {
+          "url": "/anatomy/male-clinical-limbs.glb",
+          "bytes": 80928,
+          "sha256": "4abcb81abdaf3a84db42cb781a6af4aa5e1722dd7531bc8b708d4e662947375e"
+        }
+      },
+      "structures": [
+        {
+          "id": "arm-left",
+          "label": "Left arm surface",
+          "layer": "clinical-limbs",
+          "nodeName": "arm-left",
+          "tissue": "skin",
+          "laterality": "left",
+          "aliases": [
+            "upper limb",
+            "upper arm",
+            "forearm",
+            "elbow"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_M_skin"
+          ],
+          "bounds": {
+            "min": [
+              0.21079254150390625,
+              1.026458740234375,
+              -0.0971221923828125
+            ],
+            "max": [
+              0.4066162109375,
+              1.517242431640625,
+              0.052459716796875
+            ]
+          }
+        },
+        {
+          "id": "lower-leg-left",
+          "label": "Left lower leg surface",
+          "layer": "clinical-limbs",
+          "nodeName": "lower-leg-left",
+          "tissue": "skin",
+          "laterality": "left",
+          "aliases": [
+            "lower leg",
+            "shin",
+            "calf"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_M_skin"
+          ],
+          "bounds": {
+            "min": [
+              0.07216644287109375,
+              0.084320068359375,
+              -0.15648651123046875
+            ],
+            "max": [
+              0.24523162841796875,
+              0.494232177734375,
+              0.056056976318359375
+            ]
+          }
+        },
+        {
+          "id": "foot-left",
+          "label": "Left foot surface",
+          "layer": "clinical-limbs",
+          "nodeName": "foot-left",
+          "tissue": "skin",
+          "laterality": "left",
+          "aliases": [
+            "foot",
+            "ankle",
+            "heel",
+            "toes"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_M_skin"
+          ],
+          "bounds": {
+            "min": [
+              0.1456756591796875,
+              0,
+              -0.1661701202392578
+            ],
+            "max": [
+              0.26799774169921875,
+              0.0838470458984375,
+              0.08823585510253906
+            ]
+          }
+        },
+        {
+          "id": "arm-right",
+          "label": "Right arm surface",
+          "layer": "clinical-limbs",
+          "nodeName": "arm-right",
+          "tissue": "skin",
+          "laterality": "right",
+          "aliases": [
+            "upper limb",
+            "upper arm",
+            "forearm",
+            "elbow"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_M_skin"
+          ],
+          "bounds": {
+            "min": [
+              -0.4071502685546875,
+              1.0262908935546875,
+              -0.09228134155273438
+            ],
+            "max": [
+              -0.20858001708984375,
+              1.51220703125,
+              0.050823211669921875
+            ]
+          }
+        },
+        {
+          "id": "lower-leg-right",
+          "label": "Right lower leg surface",
+          "layer": "clinical-limbs",
+          "nodeName": "lower-leg-right",
+          "tissue": "skin",
+          "laterality": "right",
+          "aliases": [
+            "lower leg",
+            "shin",
+            "calf"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_M_skin"
+          ],
+          "bounds": {
+            "min": [
+              -0.2552490234375,
+              0.0854339599609375,
+              -0.1633892059326172
+            ],
+            "max": [
+              -0.075897216796875,
+              0.4954376220703125,
+              0.0558319091796875
+            ]
+          }
+        },
+        {
+          "id": "foot-right",
+          "label": "Right foot surface",
+          "layer": "clinical-limbs",
+          "nodeName": "foot-right",
+          "tissue": "skin",
+          "laterality": "right",
+          "aliases": [
+            "foot",
+            "ankle",
+            "heel",
+            "toes"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_M_skin"
+          ],
+          "bounds": {
+            "min": [
+              -0.2792205810546875,
+              0.003143310546875,
+              -0.16721153259277344
+            ],
+            "max": [
+              -0.15567779541015625,
+              0.08477783203125,
+              0.08644485473632812
+            ]
+          }
+        }
+      ]
+    },
+    "female": {
+      "label": "Female reference",
+      "layers": {
+        "clinical-limbs": {
+          "url": "/anatomy/female-clinical-limbs.glb",
+          "bytes": 84336,
+          "sha256": "35ad8c5b58f1a9bd8e112eab36764a5b1ca03049d3d47813b574f91de20f67c8"
+        }
+      },
+      "structures": [
+        {
+          "id": "arm-left",
+          "label": "Left arm surface",
+          "layer": "clinical-limbs",
+          "nodeName": "arm-left",
+          "tissue": "skin",
+          "laterality": "left",
+          "aliases": [
+            "upper limb",
+            "upper arm",
+            "forearm",
+            "elbow"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_F_skin"
+          ],
+          "bounds": {
+            "min": [
+              0.18590927124023438,
+              0.9073333740234375,
+              -0.15676307678222656
+            ],
+            "max": [
+              0.36653900146484375,
+              1.379241943359375,
+              -0.016981124877929688
+            ]
+          }
+        },
+        {
+          "id": "lower-leg-left",
+          "label": "Left lower leg surface",
+          "layer": "clinical-limbs",
+          "nodeName": "lower-leg-left",
+          "tissue": "skin",
+          "laterality": "left",
+          "aliases": [
+            "lower leg",
+            "shin",
+            "calf"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_F_skin"
+          ],
+          "bounds": {
+            "min": [
+              0.04843902587890625,
+              0.073028564453125,
+              -0.15880203247070312
+            ],
+            "max": [
+              0.17569732666015625,
+              0.4148406982421875,
+              -0.00125885009765625
+            ]
+          }
+        },
+        {
+          "id": "foot-left",
+          "label": "Left foot surface",
+          "layer": "clinical-limbs",
+          "nodeName": "foot-left",
+          "tissue": "skin",
+          "laterality": "left",
+          "aliases": [
+            "foot",
+            "ankle",
+            "heel",
+            "toes"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_F_skin"
+          ],
+          "bounds": {
+            "min": [
+              0.09155654907226562,
+              0.0005645751953125,
+              -0.16359329223632812
+            ],
+            "max": [
+              0.17950439453125,
+              0.0709381103515625,
+              0.10460090637207031
+            ]
+          }
+        },
+        {
+          "id": "arm-right",
+          "label": "Right arm surface",
+          "layer": "clinical-limbs",
+          "nodeName": "arm-right",
+          "tissue": "skin",
+          "laterality": "right",
+          "aliases": [
+            "upper limb",
+            "upper arm",
+            "forearm",
+            "elbow"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_F_skin"
+          ],
+          "bounds": {
+            "min": [
+              -0.36913299560546875,
+              0.9206085205078125,
+              -0.1627197265625
+            ],
+            "max": [
+              -0.1863250732421875,
+              1.385406494140625,
+              -0.016939163208007812
+            ]
+          }
+        },
+        {
+          "id": "lower-leg-right",
+          "label": "Right lower leg surface",
+          "layer": "clinical-limbs",
+          "nodeName": "lower-leg-right",
+          "tissue": "skin",
+          "laterality": "right",
+          "aliases": [
+            "lower leg",
+            "shin",
+            "calf"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_F_skin"
+          ],
+          "bounds": {
+            "min": [
+              -0.20017242431640625,
+              0.072357177734375,
+              -0.1453418731689453
+            ],
+            "max": [
+              -0.07456588745117188,
+              0.4152679443359375,
+              0.003448486328125
+            ]
+          }
+        },
+        {
+          "id": "foot-right",
+          "label": "Right foot surface",
+          "layer": "clinical-limbs",
+          "nodeName": "foot-right",
+          "tissue": "skin",
+          "laterality": "right",
+          "aliases": [
+            "foot",
+            "ankle",
+            "heel",
+            "toes"
+          ],
+          "derivedFrom": "skin",
+          "sourceNodes": [
+            "VH_F_skin"
+          ],
+          "bounds": {
+            "min": [
+              -0.20389175415039062,
+              0.0001068115234375,
+              -0.1445465087890625
+            ],
+            "max": [
+              -0.10927963256835938,
+              0.07177734375,
+              0.10803794860839844
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

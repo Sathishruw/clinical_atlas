@@ -1,0 +1,69 @@
+Clinical Twin anatomy asset attribution
+
+Geometry adapted from Kristen Browne and Heidi Schlehlein (2026), 3D Reference
+Organ Set for United, Male v1.10 and 3D Reference Organ Set for United, Female
+v1.10, part of HuBMAP's Human Reference Atlas v2.5 3D Reference Object Library.
+
+Library: https://humanatlas.io/3d-reference-library
+Male source: https://purl.humanatlas.io/ref-organ/united-male/v1.10
+Female source: https://purl.humanatlas.io/ref-organ/united-female/v1.10
+License: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+The HRA derives these models from several sources, including the U.S. National
+Library of Medicine's Visible Human Project and the Allen Human Reference
+Atlas – 3D, 2020. The HRA library documents source credits by organ.
+
+Anatomical labels and ontology identifiers were cross-referenced against
+Ellen M. Quardokus, Heidi Schlehlein, Bruce W. Herr II, and Katy Börner's
+HRA ASCT+B to 3D Reference Object crosswalk v1.10.
+https://purl.humanatlas.io/ref-organ/asct-b-3d-models-crosswalk/v1.10
+
+Adaptations by Clinical Twin: selected and grouped reference structures,
+baked source world transforms, moved the floor origin vertically, simplified
+mesh geometry, welded coincident geometry vertices with averaged normals where
+needed, changed display colors, and quantized and compressed the GLB buffers.
+The selectable hand and head regions are triangle subsets of the same reference
+skin surface. They are bounded by the wrists and upper neck, respectively.
+
+The selectable arm, lower-leg, and foot surfaces likewise retain triangles from
+that prepared reference skin in the same coordinates. Their open cut edges
+follow approximate shoulder, wrist, knee, and ankle landmarks in each body pose.
+Rebuild them with node scripts/clinical-limbs-pipeline.mjs.
+
+The bodies are adult reference illustrations. Coverage varies by model.
+The skeletal layer depicts available spine, pelvis and leg geometry, as well
+as selected knee ligaments, quadriceps tendons and cartilage. The muscle
+layer depicts named eye muscles and the rectus femoris on each side. The
+vascular, nervous and lymphatic layers show selected structures. Display
+colors are illustrative.
+
+Supplementary ankle and foot bones
+
+Source: Seyed Hamidreza Alavi and Malte Asseln (2026), Visible-Human-3d-Models.
+Dataset: https://doi.org/10.57967/hf/10464
+License: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Underlying aligned CT release: Thor E. Andreassen, Donald R. Hume, Landon D.
+Hamilton, Karen E. Walker, Sean E. Higinbotham, and Kevin B. Shelburne (2023),
+Three Dimensional Lower Extremity Musculoskeletal Geometry of the Visible
+Human Female and Male, Scientific Data 10, 34.
+https://doi.org/10.1038/s41597-022-01905-2
+
+Adaptations by Clinical Twin: selected talus, calcaneus, and navicular meshes,
+independently registered each leg to the paired HRA tibia and fibula with
+rigid transforms, simplified geometry, and recolored and compressed the result.
+This educational composite has approximate alignment. The source contains
+bone geometry only.
+
+Separate muscular references
+
+The Muscles view and the Upper arm study use separate licensed BodyParts3D
+assets. Their sources and adaptation details are recorded in
+muscle-body-NOTICE.txt and upper-limb-NOTICE.txt, respectively.
+
+Separate skeletal references
+
+The Bones view uses male and female Visible Human CT models from BoneHub.
+See skeleton-NOTICE.txt for source credits, adaptations, and coverage.
